@@ -5,7 +5,7 @@ const PAGE_CONFIG = window.IPA_EXAM_CONFIG?.[window.IPA_ACTIVE_EXAM || "a1"] || 
 const STORAGE_KEY = PAGE_CONFIG.storageKey || "ipa-a1-common-progress-v1";
 const EXPECTED_QUESTION_COUNT = PAGE_CONFIG.expectedQuestionCount || 600;
 const MAX_QUESTION_NUMBER = PAGE_CONFIG.maxQuestionNumber || 30;
-const APP_VERSION = "5.7.0";
+const APP_VERSION = "5.8.0";
 const IS_ORIGINAL_MOCK = PAGE_CONFIG.moduleKind === "original-mock";
 const EXAM_LONG_PRESS_MS = 3000;
 const MARKERS = ["1", "2", "3", "4"];
@@ -54,7 +54,10 @@ function sourceLabel(q) {
   return IS_ORIGINAL_MOCK ? `オリジナル予想問題 ${examLabel(q.exam)} 問${q.questionNumber}` :
     `${q.year}年度 ${q.season === "spring" ? "春期" : "秋期"} ${PAGE_CONFIG.sourceExamLabel || "高度試験 午前Ⅰ"} 問${q.questionNumber}`;
 }
-function questionLabel(q) { return `${examLabel(q.exam)}・問${q.questionNumber}${IS_ORIGINAL_MOCK?` / ${q.field}`:""}`; }
+function questionLabel(q) {
+  const detail = IS_ORIGINAL_MOCK ? q.field : (q.genre || "");
+  return `${examLabel(q.exam)}・問${q.questionNumber}${detail ? ` / ${detail}` : ""}`;
+}
 function stageCounts(items = state.allQuestions) {
   const counts = {new:0, miss:0, hit:0, double:0, triple:0};
   items.forEach(q => { ++counts[stageOf(q.id)]; });
@@ -112,6 +115,21 @@ function renderExams() {
   if (!keys.length) { const p=document.createElement("p");p.className="ipa-empty";p.textContent="確認済みの問題を追加すると、ここに年度が表示されます。";area.append(p); }
   installExamLongPressReset();
 }
+function renderGenres() {
+  const area = el("genre-options");
+  if (!area || !Array.isArray(PAGE_CONFIG.genres)) return;
+  area.replaceChildren();
+  PAGE_CONFIG.genres.forEach(genre => {
+    const input = document.createElement("input");
+    input.type="checkbox"; input.id=`genre-${genre.id}`; input.name="genre";
+    input.value=genre.id; input.checked=true;
+    const label = document.createElement("label");
+    label.className="chip"; label.htmlFor=input.id;
+    const count = state.allQuestions.filter(q=>q.genreId===genre.id).length;
+    label.textContent=`${genre.label}（${count}問）`;
+    area.append(input,label);
+  });
+}
 function renderFields() {
   const area = el("field-options");
   if (!area || !IS_ORIGINAL_MOCK) return;
@@ -161,8 +179,10 @@ function filteredQuestions() {
   const ranges = byName("range").map(s => s.split("-").map(Number));
   const stages = new Set(byName("stage"));
   const fields = IS_ORIGINAL_MOCK ? new Set(byName("field")) : null;
+  const genres = Array.isArray(PAGE_CONFIG.genres) ? new Set(byName("genre")) : null;
   return state.allQuestions.filter(q => exams.has(q.exam)
     && (!fields || fields.has(q.fieldId))
+    && (!genres || genres.has(q.genreId))
     && ranges.some(([lo,hi]) => q.questionNumber >= lo && q.questionNumber <= hi)
     && stages.has(stageOf(q.id)));
 }
@@ -374,6 +394,8 @@ async function init() {
         if (typeof url !== "string" || !/^https:\/\/www\.sc-siken\.com\/kakomon\//.test(url))
           throw Error(`画像URL検証に失敗：${q.id}`);
       }
+      if (Array.isArray(PAGE_CONFIG.genres) && !PAGE_CONFIG.genres.some(g=>g.id===q.genreId))
+        throw Error(`ジャンル検証に失敗：${q.id}`);
       ids.add(q.id);
     }
     state.allQuestions=questions;
@@ -381,20 +403,26 @@ async function init() {
       ? `オリジナル予想問題 ${questions.length}問を収録（独立査読後に改修。最終改修分の再査読は未実施）。`
       : `収録 ${questions.length}問（要出典照合 ${questions.filter(q=>q.qaTier==="review").length}問・本文/選択肢未取得 ${questions.filter(q=>q.qaTier==="reference").length}問）。`;
     state.progress=loadProgress();
-    renderExams();renderFields();renderMastery();updateAvailability();
+    renderExams();renderGenres();renderFields();renderMastery();updateAvailability();
   } catch(error){showError(`問題を読み込めませんでした：${error.message}`);el("start-btn").disabled=true;}
   el("start-btn").addEventListener("click",startExam);
   el("next-btn").addEventListener("click",next);
   el("back-to-start-btn").addEventListener("click",()=>{showScreen("screen-start");renderMastery();updateAvailability();});
   el("reset-progress-btn").addEventListener("click",resetAll);
   el("exam-toggle-btn").addEventListener("click",()=>{const inputs=[...document.querySelectorAll('input[name="exam"]')];const all=inputs.every(e=>e.checked);inputs.forEach(e=>e.checked=!all);updateAvailability();});
+  if (Array.isArray(PAGE_CONFIG.genres) && el("genre-toggle-btn")) el("genre-toggle-btn").addEventListener("click",()=>{
+    const inputs=[...document.querySelectorAll('input[name="genre"]')];
+    const all=inputs.every(e=>e.checked);
+    inputs.forEach(e=>e.checked=!all);
+    updateAvailability();
+  });
   if(IS_ORIGINAL_MOCK) el("field-toggle-btn").addEventListener("click",()=>{
     const inputs=[...document.querySelectorAll('input[name="field"]')];
     const all=inputs.every(e=>e.checked);
     inputs.forEach(e=>e.checked=!all);
     updateAvailability();
   });
-  document.addEventListener("change",event=>{if(event.target.matches('input[name="exam"],input[name="range"],input[name="stage"],input[name="field"]'))updateAvailability();});
+  document.addEventListener("change",event=>{if(event.target.matches('input[name="exam"],input[name="range"],input[name="stage"],input[name="field"],input[name="genre"]'))updateAvailability();});
   document.addEventListener("keydown",event=>{
     if(el("screen-quiz").hidden || event.altKey || event.ctrlKey || event.metaKey || event.target.closest("input,textarea"))return;
     if(MARKERS.includes(event.key)){const btn=el("answer-area").querySelectorAll(".choice-btn")[Number(event.key)-1];btn?.click();event.preventDefault();}

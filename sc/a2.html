@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#101014">
   <title>SC 科目A-2 四択トレーニング</title>
-  <link rel="stylesheet" href="../assets/style.css?v=0.5.4">
+  <link rel="stylesheet" href="../assets/style.css?v=0.5.5">
   <style>
     .ipa-note{font-size:.9rem;line-height:1.7;color:#bcbcc5;margin:12px 0}
     .ipa-notice{border-left:3px solid #d3aa71;padding:10px 14px;background:#2d2925;border-radius:4px;line-height:1.7}
@@ -65,6 +65,11 @@
    <p class="panel-desc">3秒長押しすると、その年度・期だけの進捗をリセットします。</p>
    <div id="exam-options" class="chip-group" role="group" aria-labelledby="exam-heading"></div>
   </section>
+  <section class="panel" aria-labelledby="genre-heading">
+   <div class="panel-head"><h2 id="genre-heading" class="panel-title">ジャンル</h2><p class="panel-note">複数選択可</p><button class="btn-ghost btn-small" id="genre-toggle-btn" type="button">すべて解除</button></div>
+   <p class="panel-desc">SC学習用に500問を8ジャンルへ分類。年度・期や進捗状態と組み合わせて絞り込めます。</p>
+   <div id="genre-options" class="chip-group" role="group" aria-labelledby="genre-heading"></div>
+  </section>
   <section class="panel" aria-labelledby="range-heading">
    <div class="panel-head"><h2 id="range-heading" class="panel-title">問題番号</h2><p class="panel-note">複数選択可</p></div>
    <div class="chip-group" role="group" aria-labelledby="range-heading">
@@ -122,9 +127,9 @@
   <section aria-label="各問題の結果"><ol id="result-list" class="result-list"></ol></section>
   <button id="back-to-start-btn" type="button" class="btn-secondary btn-block">スタート画面に戻る</button>
  </main>
- <footer class="app-footer"><p>SC 科目A-2 四択トレーニング • V5.3（600問版）• IPA非公式</p><p>過去問題の著作権はIPA等の権利者に帰属します。出典は各設問に表示します。</p></footer>
+ <footer class="app-footer"><p>SC 科目A-2 四択トレーニング • V5.8（500問・8ジャンル）• IPA非公式</p><p>過去問題の著作権はIPA等の権利者に帰属します。出典は各設問に表示します。</p></footer>
 </div>
-<script src="../assets/exam-config.js?v=0.5.4"></script>
+<script src="../assets/exam-config.js?v=0.5.5"></script>
 <script>window.IPA_ACTIVE_EXAM = "scA2";</script>
-<script src="../assets/app.js?v=0.5.4"></script>
+<script src="../assets/app.js?v=0.5.5"></script>
 </body></html>

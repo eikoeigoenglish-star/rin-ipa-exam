@@ -21,7 +21,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2025a-002",
@@ -45,7 +47,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2025a-003",
@@ -69,7 +73,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2025a-004",
@@ -93,7 +99,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2025a-005",
@@ -117,7 +125,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2025a-006",
@@ -141,7 +151,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2025a-007",
@@ -165,7 +177,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2025a-008",
@@ -189,7 +203,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2025a-009",
@@ -213,7 +229,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2025a-010",
@@ -237,7 +255,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2025a-011",
@@ -261,7 +281,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2025a-012",
@@ -285,7 +307,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2025a-013",
@@ -309,7 +333,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2025a-014",
@@ -333,7 +359,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2025a-015",
@@ -357,7 +385,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2025a-016",
@@ -383,7 +413,9 @@
     ],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2025a-017",
@@ -407,7 +439,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2025a-018",
@@ -433,7 +467,9 @@
     ],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "ネットワーク応用"
+    "subcategory": "ネットワーク応用",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2025a-019",
@@ -457,7 +493,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "通信プロトコル"
+    "subcategory": "通信プロトコル",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2025a-020",
@@ -481,7 +519,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "ネットワーク応用"
+    "subcategory": "ネットワーク応用",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2025a-021",
@@ -505,7 +545,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "データベース",
-    "subcategory": "トランザクション処理"
+    "subcategory": "トランザクション処理",
+    "genreId": "database",
+    "genre": "データベース"
   },
   {
     "id": "sc-a2-2025a-022",
@@ -535,7 +577,9 @@
     "subcategory": "ソフトウェア結合・適格性テスト",
     "questionImageRefs": [
       "https://www.sc-siken.com/kakomon/07_aki/img/22.png"
-    ]
+    ],
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2025a-023",
@@ -559,7 +603,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ソフトウェア開発管理技術",
-    "subcategory": "知的財産適用管理"
+    "subcategory": "知的財産適用管理",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2025a-024",
@@ -589,7 +635,9 @@
     "subcategory": "サービスマネジメントプロセス",
     "questionImageRefs": [
       "https://www.sc-siken.com/kakomon/07_aki/img/24.png"
-    ]
+    ],
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2025a-025",
@@ -613,7 +661,9 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "システム監査",
-    "subcategory": "システム監査"
+    "subcategory": "システム監査",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2025s-001",
@@ -637,7 +687,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2025s-002",
@@ -661,7 +713,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2025s-003",
@@ -685,7 +739,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2025s-004",
@@ -709,7 +765,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2025s-005",
@@ -733,7 +791,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2025s-006",
@@ -757,7 +817,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2025s-007",
@@ -781,7 +843,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2025s-008",
@@ -805,7 +869,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2025s-009",
@@ -829,7 +895,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2025s-010",
@@ -853,7 +921,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2025s-011",
@@ -877,7 +947,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2025s-012",
@@ -901,7 +973,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2025s-013",
@@ -925,7 +999,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ技術評価"
+    "subcategory": "セキュリティ技術評価",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2025s-014",
@@ -949,7 +1025,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2025s-015",
@@ -973,7 +1051,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2025s-016",
@@ -997,7 +1077,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2025s-017",
@@ -1021,7 +1103,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2025s-018",
@@ -1048,7 +1132,9 @@
     "subcategory": "データ通信と制御",
     "unassignedImageRefs": [
       "https://www.sc-siken.com/kakomon/07_haru/img/18.png"
-    ]
+    ],
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2025s-019",
@@ -1072,7 +1158,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "通信プロトコル"
+    "subcategory": "通信プロトコル",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2025s-020",
@@ -1099,7 +1187,9 @@
     "subcategory": "ネットワーク応用",
     "unassignedImageRefs": [
       "https://www.sc-siken.com/kakomon/07_haru/img/20.png"
-    ]
+    ],
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2025s-021",
@@ -1144,7 +1234,9 @@
       [
         "https://www.sc-siken.com/kakomon/07_haru/img/21e.png"
       ]
-    ]
+    ],
+    "genreId": "database",
+    "genre": "データベース"
   },
   {
     "id": "sc-a2-2025s-022",
@@ -1168,7 +1260,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "システム開発技術",
-    "subcategory": "ソフトウェア構築"
+    "subcategory": "ソフトウェア構築",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2025s-023",
@@ -1192,7 +1286,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ソフトウェア開発管理技術",
-    "subcategory": "開発プロセス・手法"
+    "subcategory": "開発プロセス・手法",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2025s-024",
@@ -1216,7 +1312,9 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "サービスマネジメント",
-    "subcategory": "サービスマネジメント"
+    "subcategory": "サービスマネジメント",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2025s-025",
@@ -1240,7 +1338,9 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "システム監査",
-    "subcategory": "内部統制"
+    "subcategory": "内部統制",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2024a-001",
@@ -1264,7 +1364,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2024a-002",
@@ -1288,7 +1390,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2024a-003",
@@ -1312,7 +1416,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2024a-004",
@@ -1336,7 +1442,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2024a-005",
@@ -1360,7 +1468,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2024a-006",
@@ -1384,7 +1494,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2024a-007",
@@ -1411,7 +1523,9 @@
     "subcategory": "情報セキュリティ",
     "unassignedImageRefs": [
       "https://www.sc-siken.com/kakomon/06_aki/img/07.png"
-    ]
+    ],
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2024a-008",
@@ -1435,7 +1549,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2024a-009",
@@ -1459,7 +1575,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2024a-010",
@@ -1483,7 +1601,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2024a-011",
@@ -1507,7 +1627,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2024a-012",
@@ -1531,7 +1653,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2024a-013",
@@ -1555,7 +1679,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2024a-014",
@@ -1579,7 +1705,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2024a-015",
@@ -1603,7 +1731,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2024a-016",
@@ -1627,7 +1757,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2024a-017",
@@ -1651,7 +1783,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2024a-018",
@@ -1675,7 +1809,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "ネットワーク管理"
+    "subcategory": "ネットワーク管理",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2024a-019",
@@ -1699,7 +1835,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "通信プロトコル"
+    "subcategory": "通信プロトコル",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2024a-020",
@@ -1723,7 +1861,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "データ通信と制御"
+    "subcategory": "データ通信と制御",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2024a-021",
@@ -1747,7 +1887,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "データベース",
-    "subcategory": "データベース設計"
+    "subcategory": "データベース設計",
+    "genreId": "database",
+    "genre": "データベース"
   },
   {
     "id": "sc-a2-2024a-022",
@@ -1771,7 +1913,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "システム開発技術",
-    "subcategory": "ソフトウェア方式設計・詳細設計"
+    "subcategory": "ソフトウェア方式設計・詳細設計",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2024a-023",
@@ -1795,7 +1939,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ソフトウェア開発管理技術",
-    "subcategory": "開発プロセス・手法"
+    "subcategory": "開発プロセス・手法",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2024a-024",
@@ -1819,7 +1965,9 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "サービスマネジメント",
-    "subcategory": "サービスマネジメントプロセス"
+    "subcategory": "サービスマネジメントプロセス",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2024a-025",
@@ -1843,7 +1991,9 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "システム監査",
-    "subcategory": "内部統制"
+    "subcategory": "内部統制",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2024s-001",
@@ -1869,7 +2019,9 @@
     ],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2024s-002",
@@ -1893,7 +2045,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2024s-003",
@@ -1917,7 +2071,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2024s-004",
@@ -1941,7 +2097,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2024s-005",
@@ -1965,7 +2123,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2024s-006",
@@ -1989,7 +2149,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2024s-007",
@@ -2013,7 +2175,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2024s-008",
@@ -2037,7 +2201,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2024s-009",
@@ -2061,7 +2227,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ技術評価"
+    "subcategory": "セキュリティ技術評価",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2024s-010",
@@ -2085,7 +2253,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ技術評価"
+    "subcategory": "セキュリティ技術評価",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2024s-011",
@@ -2109,7 +2279,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2024s-012",
@@ -2133,7 +2305,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2024s-013",
@@ -2157,7 +2331,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2024s-014",
@@ -2181,7 +2357,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2024s-015",
@@ -2205,7 +2383,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2024s-016",
@@ -2232,7 +2412,9 @@
     "subcategory": "セキュリティ実装技術",
     "unassignedImageRefs": [
       "https://www.sc-siken.com/kakomon/06_haru/img/16.png"
-    ]
+    ],
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2024s-017",
@@ -2256,7 +2438,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2024s-018",
@@ -2280,7 +2464,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "通信プロトコル"
+    "subcategory": "通信プロトコル",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2024s-019",
@@ -2304,7 +2490,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "通信プロトコル"
+    "subcategory": "通信プロトコル",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2024s-020",
@@ -2328,7 +2516,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "通信プロトコル"
+    "subcategory": "通信プロトコル",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2024s-021",
@@ -2357,7 +2547,9 @@
     "subcategory": "データ操作",
     "questionImageRefs": [
       "https://www.sc-siken.com/kakomon/06_haru/img/21.png"
-    ]
+    ],
+    "genreId": "database",
+    "genre": "データベース"
   },
   {
     "id": "sc-a2-2024s-022",
@@ -2381,7 +2573,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "システム開発技術",
-    "subcategory": "ソフトウェア方式設計・詳細設計"
+    "subcategory": "ソフトウェア方式設計・詳細設計",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2024s-023",
@@ -2405,7 +2599,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "システム開発技術",
-    "subcategory": "ソフトウェア構築"
+    "subcategory": "ソフトウェア構築",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2024s-024",
@@ -2446,7 +2642,9 @@
       [
         "https://www.sc-siken.com/kakomon/06_haru/img/24e.png"
       ]
-    ]
+    ],
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2024s-025",
@@ -2470,7 +2668,9 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "システム監査",
-    "subcategory": "内部統制"
+    "subcategory": "内部統制",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2023a-001",
@@ -2494,7 +2694,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2023a-002",
@@ -2518,7 +2720,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2023a-003",
@@ -2542,7 +2746,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2023a-004",
@@ -2566,7 +2772,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2023a-005",
@@ -2590,7 +2798,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2023a-006",
@@ -2614,7 +2824,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2023a-007",
@@ -2638,7 +2850,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2023a-008",
@@ -2662,7 +2876,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2023a-009",
@@ -2686,7 +2902,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2023a-010",
@@ -2710,7 +2928,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2023a-011",
@@ -2734,7 +2954,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2023a-012",
@@ -2758,7 +2980,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ技術評価"
+    "subcategory": "セキュリティ技術評価",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2023a-013",
@@ -2782,7 +3006,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2023a-014",
@@ -2806,7 +3032,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2023a-015",
@@ -2830,7 +3058,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2023a-016",
@@ -2854,7 +3084,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2023a-017",
@@ -2878,7 +3110,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2023a-018",
@@ -2902,7 +3136,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "通信プロトコル"
+    "subcategory": "通信プロトコル",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2023a-019",
@@ -2926,7 +3162,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "通信プロトコル"
+    "subcategory": "通信プロトコル",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2023a-020",
@@ -2950,7 +3188,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "通信プロトコル"
+    "subcategory": "通信プロトコル",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2023a-021",
@@ -2974,7 +3214,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "データベース",
-    "subcategory": "データベース設計"
+    "subcategory": "データベース設計",
+    "genreId": "database",
+    "genre": "データベース"
   },
   {
     "id": "sc-a2-2023a-022",
@@ -2998,7 +3240,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ソフトウェア開発管理技術",
-    "subcategory": "開発プロセス・手法"
+    "subcategory": "開発プロセス・手法",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2023a-023",
@@ -3022,7 +3266,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ソフトウェア開発管理技術",
-    "subcategory": "開発プロセス・手法"
+    "subcategory": "開発プロセス・手法",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2023a-024",
@@ -3046,7 +3292,9 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "サービスマネジメント",
-    "subcategory": "サービスマネジメント"
+    "subcategory": "サービスマネジメント",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2023a-025",
@@ -3070,7 +3318,9 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "システム監査",
-    "subcategory": "システム監査"
+    "subcategory": "システム監査",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2023s-001",
@@ -3094,7 +3344,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2023s-002",
@@ -3118,7 +3370,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2023s-003",
@@ -3142,7 +3396,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2023s-004",
@@ -3166,7 +3422,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2023s-005",
@@ -3190,7 +3448,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2023s-006",
@@ -3214,7 +3474,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2023s-007",
@@ -3238,7 +3500,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2023s-008",
@@ -3262,7 +3526,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2023s-009",
@@ -3286,7 +3552,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2023s-010",
@@ -3310,7 +3578,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2023s-011",
@@ -3334,7 +3604,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2023s-012",
@@ -3358,7 +3630,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2023s-013",
@@ -3382,7 +3656,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2023s-014",
@@ -3408,7 +3684,9 @@
     ],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2023s-015",
@@ -3432,7 +3710,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2023s-016",
@@ -3456,7 +3736,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2023s-017",
@@ -3483,7 +3765,9 @@
     "subcategory": "セキュリティ実装技術",
     "unassignedImageRefs": [
       "https://www.sc-siken.com/kakomon/05_haru/img/17.png"
-    ]
+    ],
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2023s-018",
@@ -3509,7 +3793,9 @@
     ],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "ネットワーク方式"
+    "subcategory": "ネットワーク方式",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2023s-019",
@@ -3533,7 +3819,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "データ通信と制御"
+    "subcategory": "データ通信と制御",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2023s-020",
@@ -3557,7 +3845,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "通信プロトコル"
+    "subcategory": "通信プロトコル",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2023s-021",
@@ -3583,7 +3873,9 @@
     ],
     "field": "テクノロジ系",
     "category": "データベース",
-    "subcategory": "データ操作"
+    "subcategory": "データ操作",
+    "genreId": "database",
+    "genre": "データベース"
   },
   {
     "id": "sc-a2-2023s-022",
@@ -3607,7 +3899,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "システム開発技術",
-    "subcategory": "システム結合・適格性テスト"
+    "subcategory": "システム結合・適格性テスト",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2023s-023",
@@ -3631,7 +3925,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ソフトウェア開発管理技術",
-    "subcategory": "知的財産適用管理"
+    "subcategory": "知的財産適用管理",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2023s-024",
@@ -3655,7 +3951,9 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "サービスマネジメント",
-    "subcategory": "サービスマネジメントプロセス"
+    "subcategory": "サービスマネジメントプロセス",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2023s-025",
@@ -3679,7 +3977,9 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "システム監査",
-    "subcategory": "システム監査"
+    "subcategory": "システム監査",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2022a-001",
@@ -3703,7 +4003,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2022a-002",
@@ -3727,7 +4029,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2022a-003",
@@ -3751,7 +4055,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2022a-004",
@@ -3775,7 +4081,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2022a-005",
@@ -3799,7 +4107,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2022a-006",
@@ -3823,7 +4133,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2022a-007",
@@ -3847,7 +4159,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2022a-008",
@@ -3871,7 +4185,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2022a-009",
@@ -3895,7 +4211,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ技術評価"
+    "subcategory": "セキュリティ技術評価",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2022a-010",
@@ -3919,7 +4237,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2022a-011",
@@ -3943,7 +4263,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2022a-012",
@@ -3967,7 +4289,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2022a-013",
@@ -3991,7 +4315,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2022a-014",
@@ -4015,7 +4341,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2022a-015",
@@ -4039,7 +4367,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2022a-016",
@@ -4066,7 +4396,9 @@
     "subcategory": "セキュリティ実装技術",
     "unassignedImageRefs": [
       "https://www.sc-siken.com/kakomon/04_aki/img/16.png"
-    ]
+    ],
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2022a-017",
@@ -4090,7 +4422,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2022a-018",
@@ -4117,7 +4451,9 @@
     ],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "通信プロトコル"
+    "subcategory": "通信プロトコル",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2022a-019",
@@ -4141,7 +4477,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "通信プロトコル"
+    "subcategory": "通信プロトコル",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2022a-020",
@@ -4165,7 +4503,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "通信プロトコル"
+    "subcategory": "通信プロトコル",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2022a-021",
@@ -4210,7 +4550,9 @@
       [
         "https://www.sc-siken.com/kakomon/04_aki/img/21e.png"
       ]
-    ]
+    ],
+    "genreId": "database",
+    "genre": "データベース"
   },
   {
     "id": "sc-a2-2022a-022",
@@ -4240,7 +4582,9 @@
     "subcategory": "ソフトウェア構築",
     "questionImageRefs": [
       "https://www.sc-siken.com/kakomon/04_aki/img/22.png"
-    ]
+    ],
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2022a-023",
@@ -4264,7 +4608,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ソフトウェア開発管理技術",
-    "subcategory": "知的財産適用管理"
+    "subcategory": "知的財産適用管理",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2022a-024",
@@ -4294,7 +4640,9 @@
     "subcategory": "サービスの設計・移行",
     "questionImageRefs": [
       "https://www.sc-siken.com/kakomon/04_aki/img/24.png"
-    ]
+    ],
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2022a-025",
@@ -4318,7 +4666,9 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "システム監査",
-    "subcategory": "システム監査"
+    "subcategory": "システム監査",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2022s-001",
@@ -4342,7 +4692,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2022s-002",
@@ -4366,7 +4718,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2022s-003",
@@ -4390,7 +4744,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2022s-004",
@@ -4417,7 +4773,9 @@
     ],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2022s-005",
@@ -4441,7 +4799,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2022s-006",
@@ -4465,7 +4825,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2022s-007",
@@ -4489,7 +4851,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2022s-008",
@@ -4513,7 +4877,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2022s-009",
@@ -4537,7 +4903,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2022s-010",
@@ -4561,7 +4929,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2022s-011",
@@ -4585,7 +4955,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2022s-012",
@@ -4614,7 +4986,9 @@
     "subcategory": "情報セキュリティ対策",
     "questionImageRefs": [
       "https://www.sc-siken.com/kakomon/04_haru/img/12.png"
-    ]
+    ],
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2022s-013",
@@ -4638,7 +5012,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2022s-014",
@@ -4662,7 +5038,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2022s-015",
@@ -4686,7 +5064,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2022s-016",
@@ -4710,7 +5090,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2022s-017",
@@ -4734,7 +5116,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2022s-018",
@@ -4758,7 +5142,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "データ通信と制御"
+    "subcategory": "データ通信と制御",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2022s-019",
@@ -4782,7 +5168,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "通信プロトコル"
+    "subcategory": "通信プロトコル",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2022s-020",
@@ -4806,7 +5194,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "データ通信と制御"
+    "subcategory": "データ通信と制御",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2022s-021",
@@ -4830,7 +5220,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "データベース",
-    "subcategory": "データベース応用"
+    "subcategory": "データベース応用",
+    "genreId": "database",
+    "genre": "データベース"
   },
   {
     "id": "sc-a2-2022s-022",
@@ -4854,7 +5246,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "システム開発技術",
-    "subcategory": "システム方式設計"
+    "subcategory": "システム方式設計",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2022s-023",
@@ -4878,7 +5272,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ソフトウェア開発管理技術",
-    "subcategory": "開発プロセス・手法"
+    "subcategory": "開発プロセス・手法",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2022s-024",
@@ -4908,7 +5304,9 @@
     "subcategory": "サービスマネジメントプロセス",
     "questionImageRefs": [
       "https://www.sc-siken.com/kakomon/04_haru/img/24.png"
-    ]
+    ],
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2022s-025",
@@ -4932,7 +5330,9 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "システム監査",
-    "subcategory": "内部統制"
+    "subcategory": "内部統制",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2021a-001",
@@ -4956,7 +5356,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2021a-002",
@@ -4980,7 +5382,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2021a-003",
@@ -5004,7 +5408,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2021a-004",
@@ -5028,7 +5434,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2021a-005",
@@ -5052,7 +5460,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2021a-006",
@@ -5076,7 +5486,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2021a-007",
@@ -5100,7 +5512,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ技術評価"
+    "subcategory": "セキュリティ技術評価",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2021a-008",
@@ -5124,7 +5538,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2021a-009",
@@ -5148,7 +5564,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2021a-010",
@@ -5172,7 +5590,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2021a-011",
@@ -5196,7 +5616,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2021a-012",
@@ -5225,7 +5647,9 @@
     "subcategory": "情報セキュリティ対策",
     "questionImageRefs": [
       "https://www.sc-siken.com/kakomon/03_aki/img/12.png"
-    ]
+    ],
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2021a-013",
@@ -5249,7 +5673,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2021a-014",
@@ -5273,7 +5699,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2021a-015",
@@ -5299,7 +5727,9 @@
     ],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2021a-016",
@@ -5323,7 +5753,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2021a-017",
@@ -5347,7 +5779,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2021a-018",
@@ -5371,7 +5805,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "ネットワーク管理"
+    "subcategory": "ネットワーク管理",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2021a-019",
@@ -5398,7 +5834,9 @@
     "subcategory": "データ通信と制御",
     "unassignedImageRefs": [
       "https://www.sc-siken.com/kakomon/03_aki/img/19.png"
-    ]
+    ],
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2021a-020",
@@ -5422,7 +5860,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "通信プロトコル"
+    "subcategory": "通信プロトコル",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2021a-021",
@@ -5448,7 +5888,9 @@
     ],
     "field": "テクノロジ系",
     "category": "データベース",
-    "subcategory": "データベース設計"
+    "subcategory": "データベース設計",
+    "genreId": "database",
+    "genre": "データベース"
   },
   {
     "id": "sc-a2-2021a-022",
@@ -5472,7 +5914,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "システム開発技術",
-    "subcategory": "ソフトウェア構築"
+    "subcategory": "ソフトウェア構築",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2021a-023",
@@ -5496,7 +5940,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ソフトウェア開発管理技術",
-    "subcategory": "知的財産適用管理"
+    "subcategory": "知的財産適用管理",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2021a-024",
@@ -5520,7 +5966,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "システム開発技術",
-    "subcategory": "システム方式設計"
+    "subcategory": "システム方式設計",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2021a-025",
@@ -5544,7 +5992,9 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "システム監査",
-    "subcategory": "システム監査"
+    "subcategory": "システム監査",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2021s-001",
@@ -5568,7 +6018,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2021s-002",
@@ -5592,7 +6044,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2021s-003",
@@ -5616,7 +6070,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2021s-004",
@@ -5640,7 +6096,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2021s-005",
@@ -5664,7 +6122,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2021s-006",
@@ -5688,7 +6148,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2021s-007",
@@ -5712,7 +6174,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2021s-008",
@@ -5736,7 +6200,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2021s-009",
@@ -5760,7 +6226,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2021s-010",
@@ -5784,7 +6252,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2021s-011",
@@ -5808,7 +6278,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2021s-012",
@@ -5835,7 +6307,9 @@
     "subcategory": "セキュリティ実装技術",
     "unassignedImageRefs": [
       "https://www.sc-siken.com/kakomon/03_haru/img/12.png"
-    ]
+    ],
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2021s-013",
@@ -5859,7 +6333,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2021s-014",
@@ -5883,7 +6359,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2021s-015",
@@ -5907,7 +6385,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2021s-016",
@@ -5931,7 +6411,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2021s-017",
@@ -5955,7 +6437,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2021s-018",
@@ -5979,7 +6463,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "ネットワーク方式"
+    "subcategory": "ネットワーク方式",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2021s-019",
@@ -6003,7 +6489,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "データ通信と制御"
+    "subcategory": "データ通信と制御",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2021s-020",
@@ -6027,7 +6515,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "通信プロトコル"
+    "subcategory": "通信プロトコル",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2021s-021",
@@ -6051,7 +6541,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "データベース",
-    "subcategory": "トランザクション処理"
+    "subcategory": "トランザクション処理",
+    "genreId": "database",
+    "genre": "データベース"
   },
   {
     "id": "sc-a2-2021s-022",
@@ -6075,7 +6567,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "システム開発技術",
-    "subcategory": "ソフトウェア方式設計・詳細設計"
+    "subcategory": "ソフトウェア方式設計・詳細設計",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2021s-023",
@@ -6099,7 +6593,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ソフトウェア開発管理技術",
-    "subcategory": "開発プロセス・手法"
+    "subcategory": "開発プロセス・手法",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2021s-024",
@@ -6123,7 +6619,9 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "サービスマネジメント",
-    "subcategory": "サービスの運用"
+    "subcategory": "サービスの運用",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2021s-025",
@@ -6147,7 +6645,9 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "システム監査",
-    "subcategory": "システム監査"
+    "subcategory": "システム監査",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2020a-001",
@@ -6171,7 +6671,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2020a-002",
@@ -6195,7 +6697,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2020a-003",
@@ -6219,7 +6723,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2020a-004",
@@ -6243,7 +6749,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2020a-005",
@@ -6267,7 +6775,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2020a-006",
@@ -6291,7 +6801,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2020a-007",
@@ -6315,7 +6827,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2020a-008",
@@ -6339,7 +6853,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2020a-009",
@@ -6363,7 +6879,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2020a-010",
@@ -6387,7 +6905,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2020a-011",
@@ -6416,7 +6936,9 @@
     "subcategory": "情報セキュリティ対策",
     "questionImageRefs": [
       "https://www.sc-siken.com/kakomon/02_aki/img/11.png"
-    ]
+    ],
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2020a-012",
@@ -6440,7 +6962,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2020a-013",
@@ -6464,7 +6988,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2020a-014",
@@ -6488,7 +7014,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2020a-015",
@@ -6512,7 +7040,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2020a-016",
@@ -6536,7 +7066,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2020a-017",
@@ -6560,7 +7092,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2020a-018",
@@ -6590,7 +7124,9 @@
     "subcategory": "通信プロトコル",
     "questionImageRefs": [
       "https://www.sc-siken.com/kakomon/02_aki/img/18.png"
-    ]
+    ],
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2020a-019",
@@ -6614,7 +7150,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2020a-020",
@@ -6638,7 +7176,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "データ通信と制御"
+    "subcategory": "データ通信と制御",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2020a-021",
@@ -6662,7 +7202,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "データベース",
-    "subcategory": "トランザクション処理"
+    "subcategory": "トランザクション処理",
+    "genreId": "database",
+    "genre": "データベース"
   },
   {
     "id": "sc-a2-2020a-022",
@@ -6686,7 +7228,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "システム開発技術",
-    "subcategory": "ソフトウェア要件定義"
+    "subcategory": "ソフトウェア要件定義",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2020a-023",
@@ -6710,7 +7254,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ソフトウェア開発管理技術",
-    "subcategory": "開発プロセス・手法"
+    "subcategory": "開発プロセス・手法",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2020a-024",
@@ -6739,7 +7285,9 @@
     "subcategory": "サービスの設計・移行",
     "questionImageRefs": [
       "https://www.sc-siken.com/kakomon/02_aki/img/24.png"
-    ]
+    ],
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2020a-025",
@@ -6763,7 +7311,9 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "システム監査",
-    "subcategory": "システム監査"
+    "subcategory": "システム監査",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2019a-001",
@@ -6787,7 +7337,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2019a-002",
@@ -6811,7 +7363,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2019a-003",
@@ -6835,7 +7389,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2019a-004",
@@ -6859,7 +7415,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2019a-005",
@@ -6883,7 +7441,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2019a-006",
@@ -6907,7 +7467,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2019a-007",
@@ -6931,7 +7493,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2019a-008",
@@ -6955,7 +7519,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2019a-009",
@@ -6979,7 +7545,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ技術評価"
+    "subcategory": "セキュリティ技術評価",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2019a-010",
@@ -7003,7 +7571,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2019a-011",
@@ -7027,7 +7597,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2019a-012",
@@ -7051,7 +7623,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2019a-013",
@@ -7075,7 +7649,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2019a-014",
@@ -7099,7 +7675,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2019a-015",
@@ -7123,7 +7701,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2019a-016",
@@ -7147,7 +7727,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2019a-017",
@@ -7174,7 +7756,9 @@
     "subcategory": "セキュリティ実装技術",
     "unassignedImageRefs": [
       "https://www.sc-siken.com/kakomon/01_aki/img/17.png"
-    ]
+    ],
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2019a-018",
@@ -7198,7 +7782,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2019a-019",
@@ -7222,7 +7808,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "ネットワーク方式"
+    "subcategory": "ネットワーク方式",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2019a-020",
@@ -7246,7 +7834,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "通信プロトコル"
+    "subcategory": "通信プロトコル",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2019a-021",
@@ -7275,7 +7865,9 @@
     "subcategory": "データベース方式",
     "questionImageRefs": [
       "https://www.sc-siken.com/kakomon/01_aki/img/21.png"
-    ]
+    ],
+    "genreId": "database",
+    "genre": "データベース"
   },
   {
     "id": "sc-a2-2019a-022",
@@ -7303,7 +7895,9 @@
     "unassignedImageRefs": [
       "https://www.sc-siken.com/kakomon/01_aki/img/22.png",
       "https://www.sc-siken.com/kakomon/01_aki/img/22a.png"
-    ]
+    ],
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2019a-023",
@@ -7327,7 +7921,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ソフトウェア開発管理技術",
-    "subcategory": "開発プロセス・手法"
+    "subcategory": "開発プロセス・手法",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2019a-024",
@@ -7351,7 +7947,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "システム開発技術",
-    "subcategory": "システム方式設計"
+    "subcategory": "システム方式設計",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2019a-025",
@@ -7375,7 +7973,9 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "システム監査",
-    "subcategory": "システム監査"
+    "subcategory": "システム監査",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2019s-001",
@@ -7399,7 +7999,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2019s-002",
@@ -7423,7 +8025,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2019s-003",
@@ -7447,7 +8051,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2019s-004",
@@ -7471,7 +8077,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2019s-005",
@@ -7495,7 +8103,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2019s-006",
@@ -7519,7 +8129,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2019s-007",
@@ -7543,7 +8155,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2019s-008",
@@ -7567,7 +8181,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2019s-009",
@@ -7591,7 +8207,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2019s-010",
@@ -7617,7 +8235,9 @@
     ],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2019s-011",
@@ -7641,7 +8261,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2019s-012",
@@ -7665,7 +8287,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2019s-013",
@@ -7691,7 +8315,9 @@
     ],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2019s-014",
@@ -7715,7 +8341,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2019s-015",
@@ -7739,7 +8367,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2019s-016",
@@ -7763,7 +8393,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2019s-017",
@@ -7787,7 +8419,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2019s-018",
@@ -7811,7 +8445,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2019s-019",
@@ -7835,7 +8471,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "通信プロトコル"
+    "subcategory": "通信プロトコル",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2019s-020",
@@ -7859,7 +8497,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "ネットワーク管理"
+    "subcategory": "ネットワーク管理",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2019s-021",
@@ -7885,7 +8525,9 @@
     ],
     "field": "テクノロジ系",
     "category": "データベース",
-    "subcategory": "データベース設計"
+    "subcategory": "データベース設計",
+    "genreId": "database",
+    "genre": "データベース"
   },
   {
     "id": "sc-a2-2019s-022",
@@ -7909,7 +8551,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ技術評価"
+    "subcategory": "セキュリティ技術評価",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2019s-023",
@@ -7933,7 +8577,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ソフトウェア開発管理技術",
-    "subcategory": "開発プロセス・手法"
+    "subcategory": "開発プロセス・手法",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2019s-024",
@@ -7957,7 +8603,9 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "サービスマネジメント",
-    "subcategory": "サービスの運用"
+    "subcategory": "サービスの運用",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2019s-025",
@@ -7981,7 +8629,9 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "システム監査",
-    "subcategory": "システム監査"
+    "subcategory": "システム監査",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2018a-001",
@@ -8005,7 +8655,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2018a-002",
@@ -8029,7 +8681,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2018a-003",
@@ -8053,7 +8707,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2018a-004",
@@ -8077,7 +8733,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2018a-005",
@@ -8101,7 +8759,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ技術評価"
+    "subcategory": "セキュリティ技術評価",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2018a-006",
@@ -8125,7 +8785,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2018a-007",
@@ -8149,7 +8811,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2018a-008",
@@ -8176,7 +8840,9 @@
     "subcategory": "セキュリティ技術評価",
     "unassignedImageRefs": [
       "https://www.sc-siken.com/kakomon/30_aki/img/08.png"
-    ]
+    ],
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2018a-009",
@@ -8200,7 +8866,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2018a-010",
@@ -8229,7 +8897,9 @@
     "subcategory": "情報セキュリティ対策",
     "questionImageRefs": [
       "https://www.sc-siken.com/kakomon/30_aki/img/10.png"
-    ]
+    ],
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2018a-011",
@@ -8253,7 +8923,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2018a-012",
@@ -8277,7 +8949,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2018a-013",
@@ -8301,7 +8975,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2018a-014",
@@ -8325,7 +9001,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2018a-015",
@@ -8349,7 +9027,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2018a-016",
@@ -8376,7 +9056,9 @@
     "subcategory": "セキュリティ実装技術",
     "unassignedImageRefs": [
       "https://www.sc-siken.com/kakomon/30_aki/img/16.png"
-    ]
+    ],
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2018a-017",
@@ -8400,7 +9082,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2018a-018",
@@ -8441,7 +9125,9 @@
       [
         "https://www.sc-siken.com/kakomon/30_aki/img/18e.png"
       ]
-    ]
+    ],
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2018a-019",
@@ -8465,7 +9151,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "通信プロトコル"
+    "subcategory": "通信プロトコル",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2018a-020",
@@ -8492,7 +9180,9 @@
     "subcategory": "通信プロトコル",
     "unassignedImageRefs": [
       "https://www.sc-siken.com/kakomon/30_aki/img/20.png"
-    ]
+    ],
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2018a-021",
@@ -8521,7 +9211,9 @@
     "subcategory": "データ操作",
     "questionImageRefs": [
       "https://www.sc-siken.com/kakomon/30_aki/img/21.png"
-    ]
+    ],
+    "genreId": "database",
+    "genre": "データベース"
   },
   {
     "id": "sc-a2-2018a-022",
@@ -8551,7 +9243,9 @@
     "subcategory": "ソフトウェア結合・適格性テスト",
     "questionImageRefs": [
       "https://www.sc-siken.com/kakomon/30_aki/img/22.png"
-    ]
+    ],
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2018a-023",
@@ -8575,7 +9269,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ソフトウェア開発管理技術",
-    "subcategory": "開発プロセス・手法"
+    "subcategory": "開発プロセス・手法",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2018a-024",
@@ -8599,7 +9295,9 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "サービスマネジメント",
-    "subcategory": "サービスマネジメントプロセス"
+    "subcategory": "サービスマネジメントプロセス",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2018a-025",
@@ -8629,7 +9327,9 @@
     "subcategory": "システム監査",
     "questionImageRefs": [
       "https://www.sc-siken.com/kakomon/30_aki/img/25.png"
-    ]
+    ],
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2018s-001",
@@ -8653,7 +9353,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ技術評価"
+    "subcategory": "セキュリティ技術評価",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2018s-002",
@@ -8677,7 +9379,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2018s-003",
@@ -8701,7 +9405,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2018s-004",
@@ -8725,7 +9431,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2018s-005",
@@ -8749,7 +9457,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2018s-006",
@@ -8773,7 +9483,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2018s-007",
@@ -8797,7 +9509,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2018s-008",
@@ -8821,7 +9535,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2018s-009",
@@ -8845,7 +9561,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2018s-010",
@@ -8869,7 +9587,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2018s-011",
@@ -8893,7 +9613,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2018s-012",
@@ -8917,7 +9639,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2018s-013",
@@ -8941,7 +9665,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2018s-014",
@@ -8965,7 +9691,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2018s-015",
@@ -8989,7 +9717,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2018s-016",
@@ -9013,7 +9743,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2018s-017",
@@ -9040,7 +9772,9 @@
     "subcategory": "セキュリティ実装技術",
     "unassignedImageRefs": [
       "https://www.sc-siken.com/kakomon/30_haru/img/17.png"
-    ]
+    ],
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2018s-018",
@@ -9064,7 +9798,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "通信プロトコル"
+    "subcategory": "通信プロトコル",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2018s-019",
@@ -9088,7 +9824,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "ネットワーク方式"
+    "subcategory": "ネットワーク方式",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2018s-020",
@@ -9112,7 +9850,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "ネットワーク応用"
+    "subcategory": "ネットワーク応用",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2018s-021",
@@ -9136,7 +9876,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "データベース",
-    "subcategory": "トランザクション処理"
+    "subcategory": "トランザクション処理",
+    "genreId": "database",
+    "genre": "データベース"
   },
   {
     "id": "sc-a2-2018s-022",
@@ -9160,7 +9902,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "システム開発技術",
-    "subcategory": "ソフトウェア要件定義"
+    "subcategory": "ソフトウェア要件定義",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2018s-023",
@@ -9184,7 +9928,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ソフトウェア開発管理技術",
-    "subcategory": "開発プロセス・手法"
+    "subcategory": "開発プロセス・手法",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2018s-024",
@@ -9214,7 +9960,9 @@
     "subcategory": "サービスマネジメントプロセス",
     "questionImageRefs": [
       "https://www.sc-siken.com/kakomon/30_haru/img/24.png"
-    ]
+    ],
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2018s-025",
@@ -9238,7 +9986,9 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "システム監査",
-    "subcategory": "システム監査"
+    "subcategory": "システム監査",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2017a-001",
@@ -9262,7 +10012,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2017a-002",
@@ -9286,7 +10038,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2017a-003",
@@ -9310,7 +10064,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2017a-004",
@@ -9334,7 +10090,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2017a-005",
@@ -9358,7 +10116,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2017a-006",
@@ -9382,7 +10142,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2017a-007",
@@ -9406,7 +10168,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2017a-008",
@@ -9430,7 +10194,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2017a-009",
@@ -9454,7 +10220,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2017a-010",
@@ -9478,7 +10246,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2017a-011",
@@ -9502,7 +10272,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2017a-012",
@@ -9526,7 +10298,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2017a-013",
@@ -9550,7 +10324,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ技術評価"
+    "subcategory": "セキュリティ技術評価",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2017a-014",
@@ -9574,7 +10350,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2017a-015",
@@ -9598,7 +10376,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2017a-016",
@@ -9627,7 +10407,9 @@
     "subcategory": "情報セキュリティ対策",
     "questionImageRefs": [
       "https://www.sc-siken.com/kakomon/29_aki/img/16.png"
-    ]
+    ],
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2017a-017",
@@ -9653,7 +10435,9 @@
     ],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2017a-018",
@@ -9680,7 +10464,9 @@
     "subcategory": "データ通信と制御",
     "unassignedImageRefs": [
       "https://www.sc-siken.com/kakomon/29_aki/img/18.png"
-    ]
+    ],
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2017a-019",
@@ -9706,7 +10492,9 @@
     ],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "ネットワーク方式"
+    "subcategory": "ネットワーク方式",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2017a-020",
@@ -9730,7 +10518,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "通信プロトコル"
+    "subcategory": "通信プロトコル",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2017a-021",
@@ -9754,7 +10544,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "データベース",
-    "subcategory": "データベース応用"
+    "subcategory": "データベース応用",
+    "genreId": "database",
+    "genre": "データベース"
   },
   {
     "id": "sc-a2-2017a-022",
@@ -9778,7 +10570,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "システム開発技術",
-    "subcategory": "ソフトウェア方式設計・詳細設計"
+    "subcategory": "ソフトウェア方式設計・詳細設計",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2017a-023",
@@ -9802,7 +10596,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ソフトウェア開発管理技術",
-    "subcategory": "知的財産適用管理"
+    "subcategory": "知的財産適用管理",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2017a-024",
@@ -9826,7 +10622,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "システム開発技術",
-    "subcategory": "システム方式設計"
+    "subcategory": "システム方式設計",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2017a-025",
@@ -9850,7 +10648,9 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "システム監査",
-    "subcategory": "システム監査"
+    "subcategory": "システム監査",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2017s-001",
@@ -9874,7 +10674,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2017s-002",
@@ -9898,7 +10700,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2017s-003",
@@ -9922,7 +10726,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2017s-004",
@@ -9946,7 +10752,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2017s-005",
@@ -9970,7 +10778,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2017s-006",
@@ -9994,7 +10804,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2017s-007",
@@ -10018,7 +10830,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ技術評価"
+    "subcategory": "セキュリティ技術評価",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2017s-008",
@@ -10045,7 +10859,9 @@
     "subcategory": "情報セキュリティ管理",
     "unassignedImageRefs": [
       "https://www.sc-siken.com/kakomon/29_haru/img/08.png"
-    ]
+    ],
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2017s-009",
@@ -10069,7 +10885,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2017s-010",
@@ -10093,7 +10911,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2017s-011",
@@ -10117,7 +10937,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2017s-012",
@@ -10141,7 +10963,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2017s-013",
@@ -10165,7 +10989,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2017s-014",
@@ -10189,7 +11015,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2017s-015",
@@ -10213,7 +11041,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2017s-016",
@@ -10237,7 +11067,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2017s-017",
@@ -10261,7 +11093,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2017s-018",
@@ -10285,7 +11119,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2017s-019",
@@ -10309,7 +11145,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "ネットワーク方式"
+    "subcategory": "ネットワーク方式",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2017s-020",
@@ -10333,7 +11171,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "データ通信と制御"
+    "subcategory": "データ通信と制御",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2017s-021",
@@ -10363,7 +11203,9 @@
     "subcategory": "データ操作",
     "questionImageRefs": [
       "https://www.sc-siken.com/kakomon/29_haru/img/21.png"
-    ]
+    ],
+    "genreId": "database",
+    "genre": "データベース"
   },
   {
     "id": "sc-a2-2017s-022",
@@ -10387,7 +11229,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "システム開発技術",
-    "subcategory": "ソフトウェア方式設計・詳細設計"
+    "subcategory": "ソフトウェア方式設計・詳細設計",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2017s-023",
@@ -10411,7 +11255,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ソフトウェア開発管理技術",
-    "subcategory": "知的財産適用管理"
+    "subcategory": "知的財産適用管理",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2017s-024",
@@ -10435,7 +11281,9 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "サービスマネジメント",
-    "subcategory": "サービスの運用"
+    "subcategory": "サービスの運用",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2017s-025",
@@ -10465,7 +11313,9 @@
     "subcategory": "システム監査",
     "questionImageRefs": [
       "https://www.sc-siken.com/kakomon/29_haru/img/25.png"
-    ]
+    ],
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2016a-001",
@@ -10489,7 +11339,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2016a-002",
@@ -10513,7 +11365,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2016a-003",
@@ -10537,7 +11391,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2016a-004",
@@ -10561,7 +11417,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2016a-005",
@@ -10585,7 +11443,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2016a-006",
@@ -10609,7 +11469,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2016a-007",
@@ -10633,7 +11495,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2016a-008",
@@ -10657,7 +11521,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2016a-009",
@@ -10681,7 +11547,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2016a-010",
@@ -10705,7 +11573,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2016a-011",
@@ -10729,7 +11599,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2016a-012",
@@ -10753,7 +11625,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2016a-013",
@@ -10777,7 +11651,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2016a-014",
@@ -10801,7 +11677,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2016a-015",
@@ -10825,7 +11703,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2016a-016",
@@ -10849,7 +11729,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2016a-017",
@@ -10876,7 +11758,9 @@
     "subcategory": "セキュリティ実装技術",
     "unassignedImageRefs": [
       "https://www.sc-siken.com/kakomon/28_aki/img/17.png"
-    ]
+    ],
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2016a-018",
@@ -10900,7 +11784,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "通信プロトコル"
+    "subcategory": "通信プロトコル",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2016a-019",
@@ -10941,7 +11827,9 @@
       [
         "https://www.sc-siken.com/kakomon/28_aki/img/19e.png"
       ]
-    ]
+    ],
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2016a-020",
@@ -10965,7 +11853,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "通信プロトコル"
+    "subcategory": "通信プロトコル",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2016a-021",
@@ -10989,7 +11879,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "データベース",
-    "subcategory": "トランザクション処理"
+    "subcategory": "トランザクション処理",
+    "genreId": "database",
+    "genre": "データベース"
   },
   {
     "id": "sc-a2-2016a-022",
@@ -11016,7 +11908,9 @@
     "subcategory": "開発プロセス・手法",
     "unassignedImageRefs": [
       "https://www.sc-siken.com/kakomon/28_aki/img/22.png"
-    ]
+    ],
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2016a-023",
@@ -11044,7 +11938,9 @@
     "unassignedImageRefs": [
       "https://www.sc-siken.com/kakomon/28_aki/img/23.png",
       "https://www.sc-siken.com/kakomon/28_aki/img/23a.png"
-    ]
+    ],
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2016a-024",
@@ -11068,7 +11964,9 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "サービスマネジメント",
-    "subcategory": "サービスマネジメント"
+    "subcategory": "サービスマネジメント",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2016a-025",
@@ -11092,7 +11990,9 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "システム監査",
-    "subcategory": "システム監査"
+    "subcategory": "システム監査",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2016s-001",
@@ -11116,7 +12016,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2016s-002",
@@ -11140,7 +12042,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2016s-003",
@@ -11164,7 +12068,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2016s-004",
@@ -11188,7 +12094,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2016s-005",
@@ -11212,7 +12120,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2016s-006",
@@ -11236,7 +12146,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2016s-007",
@@ -11260,7 +12172,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2016s-008",
@@ -11284,7 +12198,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2016s-009",
@@ -11308,7 +12224,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2016s-010",
@@ -11332,7 +12250,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2016s-011",
@@ -11356,7 +12276,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2016s-012",
@@ -11380,7 +12302,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2016s-013",
@@ -11404,7 +12328,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2016s-014",
@@ -11428,7 +12354,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2016s-015",
@@ -11452,7 +12380,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2016s-016",
@@ -11476,7 +12406,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2016s-017",
@@ -11503,7 +12435,9 @@
     "subcategory": "セキュリティ実装技術",
     "unassignedImageRefs": [
       "https://www.sc-siken.com/kakomon/28_haru/img/17.png"
-    ]
+    ],
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2016s-018",
@@ -11527,7 +12461,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "ネットワーク方式"
+    "subcategory": "ネットワーク方式",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2016s-019",
@@ -11551,7 +12487,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "通信プロトコル"
+    "subcategory": "通信プロトコル",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2016s-020",
@@ -11575,7 +12513,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "通信プロトコル"
+    "subcategory": "通信プロトコル",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2016s-021",
@@ -11605,7 +12545,9 @@
     "subcategory": "データ操作",
     "questionImageRefs": [
       "https://www.sc-siken.com/kakomon/28_haru/img/21.png"
-    ]
+    ],
+    "genreId": "database",
+    "genre": "データベース"
   },
   {
     "id": "sc-a2-2016s-022",
@@ -11629,7 +12571,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "システム開発技術",
-    "subcategory": "システム方式設計"
+    "subcategory": "システム方式設計",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2016s-023",
@@ -11653,7 +12597,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ソフトウェア開発管理技術",
-    "subcategory": "開発プロセス・手法"
+    "subcategory": "開発プロセス・手法",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2016s-024",
@@ -11677,7 +12623,9 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "サービスマネジメント",
-    "subcategory": "サービスマネジメントプロセス"
+    "subcategory": "サービスマネジメントプロセス",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2016s-025",
@@ -11701,7 +12649,9 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "システム監査",
-    "subcategory": "内部統制"
+    "subcategory": "内部統制",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2015a-001",
@@ -11725,7 +12675,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2015a-002",
@@ -11749,7 +12701,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2015a-003",
@@ -11773,7 +12727,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2015a-004",
@@ -11797,7 +12753,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2015a-005",
@@ -11821,7 +12779,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2015a-006",
@@ -11845,7 +12805,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ技術評価"
+    "subcategory": "セキュリティ技術評価",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2015a-007",
@@ -11869,7 +12831,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ管理"
+    "subcategory": "情報セキュリティ管理",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2015a-008",
@@ -11893,7 +12857,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2015a-009",
@@ -11917,7 +12883,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "security-management",
+    "genre": "セキュリティ管理・標準・法制度"
   },
   {
     "id": "sc-a2-2015a-010",
@@ -11941,7 +12909,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2015a-011",
@@ -11965,7 +12935,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2015a-012",
@@ -11989,7 +12961,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2015a-013",
@@ -12013,7 +12987,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "defense-ops",
+    "genre": "セキュリティ対策・監視・インシデント対応"
   },
   {
     "id": "sc-a2-2015a-014",
@@ -12037,7 +13013,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ"
+    "subcategory": "情報セキュリティ",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2015a-015",
@@ -12061,7 +13039,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2015a-016",
@@ -12085,7 +13065,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "情報セキュリティ対策"
+    "subcategory": "情報セキュリティ対策",
+    "genreId": "attacks-vulns",
+    "genre": "攻撃手法・脆弱性"
   },
   {
     "id": "sc-a2-2015a-017",
@@ -12109,7 +13091,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "セキュリティ",
-    "subcategory": "セキュリティ実装技術"
+    "subcategory": "セキュリティ実装技術",
+    "genreId": "crypto-auth",
+    "genre": "暗号・認証・PKI"
   },
   {
     "id": "sc-a2-2015a-018",
@@ -12133,7 +13117,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "通信プロトコル"
+    "subcategory": "通信プロトコル",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2015a-019",
@@ -12157,7 +13143,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "通信プロトコル"
+    "subcategory": "通信プロトコル",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2015a-020",
@@ -12181,7 +13169,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ネットワーク",
-    "subcategory": "通信プロトコル"
+    "subcategory": "通信プロトコル",
+    "genreId": "network",
+    "genre": "ネットワーク・通信"
   },
   {
     "id": "sc-a2-2015a-021",
@@ -12205,7 +13195,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "データベース",
-    "subcategory": "データベース応用"
+    "subcategory": "データベース応用",
+    "genreId": "database",
+    "genre": "データベース"
   },
   {
     "id": "sc-a2-2015a-022",
@@ -12229,7 +13221,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ソフトウェア開発管理技術",
-    "subcategory": "構成管理・変更管理"
+    "subcategory": "構成管理・変更管理",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2015a-023",
@@ -12253,7 +13247,9 @@
     "reviewReasons": [],
     "field": "テクノロジ系",
     "category": "ソフトウェア開発管理技術",
-    "subcategory": "知的財産適用管理"
+    "subcategory": "知的財産適用管理",
+    "genreId": "development",
+    "genre": "システム・ソフトウェア開発"
   },
   {
     "id": "sc-a2-2015a-024",
@@ -12277,7 +13273,9 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "サービスマネジメント",
-    "subcategory": "サービスの運用"
+    "subcategory": "サービスの運用",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   },
   {
     "id": "sc-a2-2015a-025",
@@ -12301,6 +13299,8 @@
     "reviewReasons": [],
     "field": "マネジメント系",
     "category": "システム監査",
-    "subcategory": "システム監査"
+    "subcategory": "システム監査",
+    "genreId": "service-audit",
+    "genre": "ITサービス・監査・内部統制"
   }
 ]

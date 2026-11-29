@@ -14,7 +14,17 @@ window.IPA_EXAM_CONFIG = Object.freeze({
     title: "SC 科目A-2", enabled: true,
     questionUrl: "../data/sc-a2/questions.json", expectedQuestionCount: 500,
     maxQuestionNumber: 25, sourceExamLabel: "SC 午前Ⅱ",
-    storageKey: "ipa-sc-a2-progress-v1"
+    storageKey: "ipa-sc-a2-progress-v1",
+    genres: Object.freeze([
+      {id:"crypto-auth",label:"暗号・認証・PKI"},
+      {id:"attacks-vulns",label:"攻撃手法・脆弱性"},
+      {id:"defense-ops",label:"セキュリティ対策・監視・インシデント対応"},
+      {id:"security-management",label:"セキュリティ管理・標準・法制度"},
+      {id:"network",label:"ネットワーク・通信"},
+      {id:"database",label:"データベース"},
+      {id:"development",label:"システム・ソフトウェア開発"},
+      {id:"service-audit",label:"ITサービス・監査・内部統制"}
+    ])
   }),
   scB: Object.freeze({ enabled: true, moduleKind: "case-mock", dataDirectory: "data/sc-b/", storageKey: "ipa-sc-b-progress-v1" }),
   pdAiA2: Object.freeze({
