@@ -120,8 +120,8 @@
     if(!pool.length){setError("選択条件に該当する設問がありません。模試回・出題形式・出題状態を確認してください。");return;}
     const count=checked("count")[0]||"all", n=count==="all"?pool.length:Number(count);
     if(!(n>=1&&n<=pool.length)){setError("出題可能な問数を選んでください。");return;}
-    const ordered=checked("order")[0]==="random"?shuffle(pool):[...pool].sort((a,b)=>a.mock.localeCompare(b.mock)||a.order-b.order);
-    state.picked=ordered.slice(0,n);state.selection={};state.at=0;
+    const sampled=shuffle(pool).slice(0,n);
+    state.picked=checked("order")[0]==="random"?sampled:sampled.sort((a,b)=>a.mock.localeCompare(b.mock)||((a.problemNo||a.order)-(b.problemNo||b.order))||(a.partNo||0)-(b.partNo||0)||a.order-b.order);state.selection={};state.at=0;
     showScreen("screen-quiz");renderQuestion();
   }
   function renderNotes(parent, notes){
@@ -289,6 +289,14 @@
     el("score").textContent=`${score} / ${state.picked.length}問 正解`;
     el("score-percent").textContent=`正答率 ${Math.round(100*score/state.picked.length)}%`;
     el("score-sub").textContent="今回の結果を設問ごとの進捗に保存しました。各設問の解説と誤答理由を確認できます。";
+    window.IPA_SESSION_AI?.render(state.picked.map(q=>{
+      const a=state.selection[q.questionId];
+      const choiceText=id=>q.choices.find(c=>c.id===id)?.text||id||"未回答";
+      const c=state.cases.get(q.caseId);
+      return {label:caseLabel(q),category:c?.caseType==="multi"?"SC科目B・複数設問":"SC科目B・単独設問",
+        question:q.stem,answer:choiceText(a),expected:choiceText(q.answer),correct:a===q.answer,
+        explanation:[q.explanation?.summary,...(q.explanation?.rationale||[])].filter(Boolean).join(" ")};
+    }),"SC 科目B");
     showScreen("screen-result");
   }
   function validateData(mock,cases,questions){

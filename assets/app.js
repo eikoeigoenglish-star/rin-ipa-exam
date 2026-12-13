@@ -194,33 +194,14 @@ function updateAvailability() {
   if (document.querySelector('input[name="count"]:checked')?.disabled) el("count-all").checked=true;
   el("start-btn").disabled = state.allQuestions.length === 0;
 }
-// 出題順は選択した年度・期および問題番号・進捗状態で絞り込んだ後に適用する。
-// 同一年の秋→春、各回は番号順。未出題のみなら既習問を自然にスキップする。
-function orderQuestionPool(pool, mode) {
-  if (mode === "random") return shuffle(pool);
-  if (IS_ORIGINAL_MOCK) return [...pool].sort((a,b)=>Number(a.exam.slice(4))-Number(b.exam.slice(4)) || a.questionNumber-b.questionNumber);
-  return [...pool].sort((a, b) =>
-    b.year - a.year ||
-    (a.season === "autumn" ? 0 : 1) - (b.season === "autumn" ? 0 : 1) ||
-    a.questionNumber - b.questionNumber ||
-    a.id.localeCompare(b.id)
-  );
-}
-// Professional A-2: interleave selected fields instead of allowing one field to dominate.
-// At each pass, take at most one question from each field. The next 23-question
-// segment rotates its starting field naturally; small pools remain usable.
-function balancedQuestionPool(pool, mode) {
-  const fields = PAGE_CONFIG.fields.map(f=>f.id).filter(id=>pool.some(q=>q.fieldId===id));
-  const ordered = orderQuestionPool(pool, mode);
-  const buckets = new Map(fields.map(id=>[id,ordered.filter(q=>q.fieldId===id)]));
-  const result=[];
-  while(result.length<pool.length) {
-    for(const id of fields) {
-      const bucket=buckets.get(id);
-      if(bucket.length) result.push(bucket.shift());
-    }
-  }
-  return result;
+// First sample from the selected pool, THEN decide presentation order.
+// Historical exam order = oldest year first, spring before autumn, then question number.
+function orderQuestionPool(sample, mode) {
+  if (mode === "random") return sample; // sample is already randomly shuffled
+  if (IS_ORIGINAL_MOCK) return [...sample].sort((a,b)=>Number(a.exam.slice(4))-Number(b.exam.slice(4)) || a.questionNumber-b.questionNumber || a.id.localeCompare(b.id));
+  return [...sample].sort((a,b)=> a.year-b.year ||
+    (a.season === "spring" ? 0 : 1) - (b.season === "spring" ? 0 : 1) ||
+    a.questionNumber-b.questionNumber || a.id.localeCompare(b.id));
 }
 function startExam() {
   hideError();
@@ -230,8 +211,8 @@ function startExam() {
   const size=count==="all"?pool.length:Number(count);
   if (!size || pool.length<size){showError("対象問題数より少ない出題数を選んでください。");return;}
   const order = byName("order")[0] || "sequential";
-  const orderedPool=IS_ORIGINAL_MOCK ? balancedQuestionPool(pool,order) : orderQuestionPool(pool,order);
-  state.questions=orderedPool.slice(0,size).map(q=>{
+  const sampled=shuffle(pool).slice(0,size);
+  state.questions=orderQuestionPool(sampled,order).map(q=>{
     // 出典照合モードでは原文のア〜エ順を維持する。
     const pairs=LABELS.map((label,i)=>({label,text:q.choices[i]??""}));
     return {...q, displayChoices:q.qaTier==="text"?shuffle(pairs):pairs};
@@ -367,6 +348,17 @@ function showResult() {
   el("score-sub").textContent=IS_ORIGINAL_MOCK
     ? "今回の結果を進捗に記録しました。非公式の予想問題です。最終改修分の独立再査読は未実施です。"
     : "今回の結果を進捗に記録しました。出典確認が必要な問題は元ページと照合してください。";
+  window.IPA_SESSION_AI?.render(state.questions.map(q=>{
+    const answer=state.answers[q.id];
+    const index=LABELS.indexOf(q.correctLabel);
+    return {
+      label:sourceLabel(q),category:q.field||q.genre||"共通・基礎知識",
+      question:q.question||"出典の原文を確認してください。",
+      answer:choiceName(q,answer),expected:choiceName(q,q.correctLabel),
+      correct:answer===q.correctLabel,explanation:q.explanation||"",
+      caveat:q.qaTier!=="text"?"図表・画像等の再現が不完全なため原典照合が必要":""
+    };
+  }), PAGE_CONFIG.title||"IPA科目A");
   showScreen("screen-result");
 }
 async function init() {

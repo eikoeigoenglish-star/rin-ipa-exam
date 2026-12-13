@@ -188,8 +188,8 @@
     const n=count==="all"?selected.length:Number(count);
     if(!Number.isInteger(n)||n<1||n>selected.length){showError("出題可能な問数を選んでください。");return;}
     if(state.activeDraft&&!window.confirm("途中保存された解答があります。破棄して新しい演習を始めますか？"))return;
-    const ordered=checked("order")[0]==="random"?shuffle(selected):[...selected].sort((a,b)=>a.setNo-b.setNo||a.order-b.order);
-    state.picked=ordered.slice(0,n);state.at=0;state.drafts={};state.answers=[];
+    const sampled=shuffle(selected).slice(0,n);
+    state.picked=checked("order")[0]==="random"?sampled:sampled.sort((a,b)=>a.setNo-b.setNo||a.order-b.order);state.at=0;state.drafts={};state.answers=[];
     saveDraft();showScreen("screen-quiz");renderQuestion();
   }
   function saveInput(){
@@ -261,13 +261,22 @@
       ? `関連回答が${undecided}問あります。下の結果一覧で自己判定すると進捗と得点に反映されます。`
       : "全問の採点が確定しました。進捗はこのブラウザに保存されています。";
   }
+  function renderSessionAi() {
+    window.IPA_SESSION_AI?.render(state.picked.map((q,i)=>{
+      const a=state.answers[i];
+      return {label:setLabel(q),category:q.category||q.difficulty||"SC用語",
+        question:q.prompt,answer:a?.answer||"未回答",expected:q.answer,
+        correct:a?.correct??null,explanation:q.explanation,
+        caveat:a?.correct===null?"関連語として採点保留。自己判定後の結果は変更される可能性があります。":""};
+    }),"SC用語記述");
+  }
   function commitRecord(record,correct){
     if(record.correct!==null)return;
     record.correct=correct;
     const previous=Object.prototype.hasOwnProperty.call(state.progress,record.questionId)?state.progress[record.questionId]:0;
     state.progress[record.questionId]=correct?Math.min(3,previous+1):0;
     record.after=stage(record.questionId);
-    saveProgress();renderMastery();updateScore();
+    saveProgress();renderMastery();updateScore();renderSessionAi();
     const item=el(`scv-result-${record.questionId}`);
     if(item){
       item.classList.toggle("is-correct",correct);
@@ -333,6 +342,7 @@
     for(const [i,q] of state.picked.entries())list.append(createResultItem(q,state.answers[i],i));
     updateScore();renderMastery();
     clearDraft();
+    renderSessionAi();
     showScreen("screen-result");
   }
   async function fetchJSON(url){

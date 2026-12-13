@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#101014">
   <title>データ・AI 科目A-2 模擬試験トレーニング</title>
-  <link rel="stylesheet" href="../../assets/style.css?v=0.5.7">
+  <link rel="stylesheet" href="../../assets/style.css?v=5.12.0">
   <style>
     .ipa-note{font-size:.9rem;line-height:1.7;color:#bcbcc5;margin:12px 0}
     .ipa-notice{border-left:3px solid #d3aa71;padding:10px 14px;background:#2d2925;border-radius:4px;line-height:1.7}
@@ -105,7 +105,7 @@
     <input type="radio" id="order-sequential" name="order" value="sequential" checked><label class="order-choice" for="order-sequential">順番に出題</label>
     <input type="radio" id="order-random" name="order" value="random"><label class="order-choice" for="order-random">ランダムに出題</label>
    </div>
-   <p class="order-help">選択した分野をなるべく均等に出題します。「順番」は各分野の問題番号順、「ランダム」は各分野内で無作為に選びます。</p>
+   <p class="order-help">どちらも選択した分野・模試回から指定問数をランダム抽出します。「順番」は古い模試回・問題番号の昇順、「ランダム」は回次も問題番号も無作為な順序です。分野別の均等抽出は行いません。</p>
   </section>
   <div id="start-error" class="alert" role="alert" hidden></div>
   <button type="button" id="start-btn" class="btn-primary btn-block">開始する</button>
@@ -132,5 +132,6 @@
 </div>
 <script src="../../assets/exam-config.js?v=0.5.7"></script>
 <script>window.IPA_ACTIVE_EXAM = "pdAiA2";</script>
-<script src="../../assets/app.js?v=0.5.7"></script>
+<script src="../../assets/session-ai.js?v=5.12.0"></script>
+<script src="../../assets/app.js?v=5.12.0"></script>
 </body></html>

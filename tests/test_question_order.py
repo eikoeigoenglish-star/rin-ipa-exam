@@ -16,7 +16,7 @@ const data=[
  {id:'e',year:2024,season:'autumn',questionNumber:1}
 ];
 const ordered=Array.from(vm.runInContext('orderQuestionPool',sandbox)(data,'sequential'),q=>q.id);
-assert.deepEqual(ordered,['d','c','a','e','b']);
+assert.deepEqual(ordered,['b','e','a','d','c']);
 assert.deepEqual(data.map(x=>x.id),['b','a','c','d','e']); // 元の配列は変わらない
 const random=Array.from(vm.runInContext('orderQuestionPool',sandbox)(data,'random'),q=>q.id).sort();
 assert.deepEqual(random,['a','b','c','d','e']);

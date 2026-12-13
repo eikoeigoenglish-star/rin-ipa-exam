@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#101014">
 <title>SC 科目B｜事例分析・択一トレーニング</title>
-<link rel="stylesheet" href="../assets/style.css?v=5.8.0">
+<link rel="stylesheet" href="../assets/style.css?v=5.12.0">
 <link rel="stylesheet" href="../assets/sc-b.css?v=5.8.0">
 </head>
 <body class="scb-page">
@@ -70,7 +70,7 @@
     <input type="radio" name="order" id="order-sequential" value="sequential" checked><label class="order-choice" for="order-sequential">順番に出題</label>
     <input type="radio" name="order" id="order-random" value="random"><label class="order-choice" for="order-random">ランダムに出題</label>
    </div>
-   <p class="panel-desc scb-order-help">「未出題」を選ぶと続きから学習できます。ランダムでは1問3答の設問も個別抽選します。</p>
+   <p class="panel-desc scb-order-help">どちらも対象設問をランダム抽出します。「順番」は古い模試回・大問番号・設問番号の昇順、「ランダム」は回次も問題番号も無作為な順序です。1問3答の設問も個別に抽選します。</p>
   </section>
   <div id="start-error" class="scb-alert" role="alert" hidden></div>
   <button type="button" class="btn-primary btn-block" id="start-btn" disabled>開始する</button>
@@ -99,6 +99,7 @@
  </main>
  <footer class="app-footer"><p>SC 科目B オリジナル模試 • 非公式学習アプリ</p><p>IPA公表サンプルを参考に独自制作した事例分析問題です。IPA公式問題ではありません。</p></footer>
 </div>
-<script src="../assets/sc-b.js?v=5.8.0" defer></script>
+<script src="../assets/session-ai.js?v=5.12.0" defer></script>
+<script src="../assets/sc-b.js?v=5.12.0" defer></script>
 </body>
 </html>

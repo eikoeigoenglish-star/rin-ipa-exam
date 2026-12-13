@@ -1351,3 +1351,10 @@ body {
   white-space: pre-wrap;
   tab-size: 4;
 }
+
+/* Current-session AI learning advice: displayed for 10–100 graded questions only. */
+.ipa-session-ai-panel[hidden]{display:none!important}
+.ipa-session-ai-panel{margin:18px 0 24px;padding:22px}
+.ipa-session-ai-panel h3{margin:0 0 8px;color:var(--gold-bright);font-size:1.1rem}
+.ipa-session-ai-note,.ipa-session-ai-status{font-size:.88rem;line-height:1.75;color:var(--text-dim)}
+.ipa-session-ai-copy{width:100%;margin-top:8px;white-space:normal;min-height:48px}
