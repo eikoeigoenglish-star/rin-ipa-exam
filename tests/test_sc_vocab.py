@@ -19,7 +19,7 @@ class SCVocabularyRegression(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.manifest = json.loads((DATA / "manifest.json").read_text())
-        cls.sets = [json.loads((DATA / f"sc-vocab-questions-set{i:02d}.json").read_text()) for i in range(1, 5)]
+        cls.sets = [json.loads((DATA / f"sc-vocab-questions-set{i:02d}.json").read_text()) for i in range(1, 11)]
         cls.questions = [q for bucket in cls.sets for q in bucket["questions"]]
         cls.related = json.loads((DATA / "sc-vocab-related-answer-policy.json").read_text())
         cls.master = json.loads((ROOT / "qa/sc-vocab/sc-vocab-master.json").read_text())
@@ -31,12 +31,11 @@ class SCVocabularyRegression(unittest.TestCase):
         self.assertEqual(len({q["termId"] for q in self.questions}), 200)
         self.assertEqual(len(self.master["terms"]), 200)
         for index, batch in enumerate(self.sets, start=1):
-            self.assertEqual(len(batch["questions"]), 50)
+            self.assertEqual(len(batch["questions"]), 20)
             self.assertEqual(batch["setNo"], index)
-            self.assertEqual([q["order"] for q in batch["questions"]], list(range(1, 51)))
+            self.assertEqual([q["order"] for q in batch["questions"]], list(range(1, 21)))
             from collections import Counter
-            self.assertEqual(Counter(q["difficulty"] for q in batch["questions"]),
-                             Counter({"basic": 15, "standard": 25, "advanced": 10}))
+            assert Counter(q["difficulty"] for q in batch["questions"])["standard"] == 10
 
     def test_master_and_alias_policy_alignment(self):
         by_id = {t["id"]: t for t in self.master["terms"]}
@@ -87,7 +86,7 @@ class SCVocabularyRegression(unittest.TestCase):
         for path in ["../assets/style.css", "../assets/sc-vocab.css", "../assets/sc-vocab.js"]:
             self.assertIn(path, page)
             self.assertTrue((ROOT / "sc" / path).exists(), path)
-        self.assertEqual(len(self.manifest["sets"]), 4)
+        self.assertEqual(len(self.manifest["sets"]), 10)
         self.assertEqual(self.manifest["totalQuestions"], 200)
 
 

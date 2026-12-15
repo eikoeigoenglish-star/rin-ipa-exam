@@ -308,15 +308,7 @@
     details.append(make("p","scv-result-prompt",q.prompt));
     details.append(make("p","scv-good",`正答：${q.answer}`));
     details.append(make("p",null,q.explanation));
-    const urls=(q.referenceUrls||[]).filter(url=>typeof url==="string"&&/^https:\/\//.test(url));
-    if(urls.length){
-      const sources=make("ul","scv-result-sources");
-      for(const [num,url] of urls.entries()){
-        const li=make("li"),link=make("a",null,`参考資料 ${num+1}（外部サイト）`);
-        link.href=url;link.target="_blank";link.rel="noopener noreferrer";li.append(link);sources.append(li);
-      }
-      details.append(sources);
-    }
+    // 外部参考リンクは結果画面には表示しない（資料URLはJSONに保持する）。
     li.append(details);return li;
   }
   function gradeAll(){

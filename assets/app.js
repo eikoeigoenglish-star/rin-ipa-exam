@@ -5,7 +5,7 @@ const PAGE_CONFIG = window.IPA_EXAM_CONFIG?.[window.IPA_ACTIVE_EXAM || "a1"] || 
 const STORAGE_KEY = PAGE_CONFIG.storageKey || "ipa-a1-common-progress-v1";
 const EXPECTED_QUESTION_COUNT = PAGE_CONFIG.expectedQuestionCount || 600;
 const MAX_QUESTION_NUMBER = PAGE_CONFIG.maxQuestionNumber || 30;
-const APP_VERSION = "5.8.0";
+const APP_VERSION = "5.13.0";
 const IS_ORIGINAL_MOCK = PAGE_CONFIG.moduleKind === "original-mock";
 const EXAM_LONG_PRESS_MS = 3000;
 const MARKERS = ["1", "2", "3", "4"];
@@ -58,14 +58,18 @@ function questionLabel(q) {
   const detail = IS_ORIGINAL_MOCK ? q.field : (q.genre || "");
   return `${examLabel(q.exam)}・問${q.questionNumber}${detail ? ` / ${detail}` : ""}`;
 }
-function stageCounts(items = state.allQuestions) {
+// 問題本文がないレコードは絶対に出題しない。図表等が未検証の問題は明示的な許可時だけ出題。
+function includeUnverified() { return !IS_ORIGINAL_MOCK && !!el("include-unverified")?.checked; }
+function canPractice(q) { return q.qaTier === "text" || (q.qaTier === "review" && includeUnverified()); }
+function stageCounts(items = state.allQuestions.filter(canPractice)) {
   const counts = {new:0, miss:0, hit:0, double:0, triple:0};
   items.forEach(q => { ++counts[stageOf(q.id)]; });
   return counts;
 }
 function renderMastery() {
-  const counts = stageCounts();
-  const total = state.allQuestions.length;
+  const eligible = state.allQuestions.filter(canPractice);
+  const counts = stageCounts(eligible);
+  const total = eligible.length;
   STAGE_KEYS.forEach(key => {
     el(`count-${key}`).textContent = counts[key];
     el(`chip-count-${key}`).textContent = counts[key];
@@ -180,7 +184,7 @@ function filteredQuestions() {
   const stages = new Set(byName("stage"));
   const fields = IS_ORIGINAL_MOCK ? new Set(byName("field")) : null;
   const genres = Array.isArray(PAGE_CONFIG.genres) ? new Set(byName("genre")) : null;
-  return state.allQuestions.filter(q => exams.has(q.exam)
+  return state.allQuestions.filter(q => canPractice(q) && exams.has(q.exam)
     && (!fields || fields.has(q.fieldId))
     && (!genres || genres.has(q.genreId))
     && ranges.some(([lo,hi]) => q.questionNumber >= lo && q.questionNumber <= hi)
@@ -192,7 +196,7 @@ function updateAvailability() {
   el("count-availability").textContent=`対象 ${pool.length}問`;
   document.querySelectorAll('input[name="count"]').forEach(input => {input.disabled = input.value !== "all" && Number(input.value)>pool.length;});
   if (document.querySelector('input[name="count"]:checked')?.disabled) el("count-all").checked=true;
-  el("start-btn").disabled = state.allQuestions.length === 0;
+  el("start-btn").disabled = pool.length === 0;
 }
 // First sample from the selected pool, THEN decide presentation order.
 // Historical exam order = oldest year first, spring before autumn, then question number.
@@ -219,15 +223,7 @@ function startExam() {
   });
   state.answers={};state.currentIndex=0;showScreen("screen-quiz");renderQuestion();
 }
-function sourceAnchor(q, label="出典の問題ページを開く") {
-  const a=document.createElement("a");
-  a.href=IS_ORIGINAL_MOCK ? q.referenceUrl : q.sourceQuestionUrl;
-  a.rel="noopener noreferrer";
-  a.target="_blank";
-  a.textContent=label;
-  return a;
-}
-// SCサイトが公開する画像URLを参照します。外部画像が表示できなければ出典リンクから確認します。
+// 外部の出典リンクは画面に表示しない。メタデータは検証・著作権表示のため保存する。
 function appendSourceImages(parent, urls, label) {
   if (!Array.isArray(urls)) return;
   urls.forEach((url, i) => {
@@ -236,7 +232,7 @@ function appendSourceImages(parent, urls, label) {
     const img = document.createElement("img"); img.src = url; img.alt = `${label} ${i+1}`;
     img.loading = "lazy"; img.referrerPolicy = "no-referrer";
     const errorNote = document.createElement("p"); errorNote.className = "ipa-label-small";
-    errorNote.textContent = "画像の表示に失敗しました。出典ページを確認してください。";
+    errorNote.textContent = "図表画像を表示できません。この問題は採点の信頼性が低いため、品質報告の確認対象です。";
     errorNote.hidden = true;
     img.addEventListener("error", () => { img.hidden = true; errorNote.hidden = false; });
     figure.append(img, errorNote); parent.append(figure);
@@ -252,15 +248,15 @@ function renderQuestion() {
   el("progress-bar").setAttribute("aria-valuenow",String(percent));
   const referenceOnly=q.qaTier==="reference";
   el("question-text").textContent=referenceOnly
-    ?"問題文・選択肢は出典ページで確認してください。" : q.question;
+    ?"この問題は本文・選択肢が未収録です。" : q.question;
   const review=el("question-review");review.replaceChildren();
   review.hidden=q.qaTier==="text";
   if(q.qaTier!=="text") {
     const p=document.createElement("p");
     p.textContent=referenceOnly
-      ?"この問題はテキストを抽出できませんでした。出典を別タブで開き、原文のア〜エから回答してください。画像選択肢の可能性があります。"
-      :"図表・数式・選択肢の一部が再現できていない可能性があります。元の問題を出典で照合してください。";
-    review.append(p,sourceAnchor(q));
+      ?"本文・選択肢が未収録のため解答できません。"
+      :"図表・数式・選択肢の再現に不備がある可能性があります。要確認の問題です。";
+    review.append(p);
   }
   // 図表や表そのものを持つ問題、または全体画像で提供される問題
   appendSourceImages(review, q.questionImageRefs, "問題図表");
@@ -276,7 +272,7 @@ function renderQuestion() {
     const body=document.createElement("span");body.className="choice-text";
     const refs = q.choiceImageRefs?.[LABELS.indexOf(choice.label)];
     const hasPicture = Array.isArray(refs) && refs.length > 0;
-    body.textContent=referenceOnly?`出典ページの選択肢 ${choice.label}`:
+    body.textContent=referenceOnly?`未収録の選択肢 ${choice.label}`:
       hasPicture ? `選択肢 ${choice.label}（画像）` : choice.text;
     if (hasPicture) appendSourceImages(body, refs, `選択肢 ${choice.label}`);
     button.append(n,body);
@@ -298,16 +294,16 @@ function next() { if(state.currentIndex<state.questions.length-1){state.currentI
 function choiceName(q, label) {
   if(!label)return "未回答";
   const i=LABELS.indexOf(label);
-  return q.choices.length===4 && i>=0 ? `${label}：${q.choices[i]}` : `${label}（原文は出典ページ参照）`;
+  return q.choices.length===4 && i>=0 ? `${label}：${q.choices[i]}` : `${label}（本文未収録）`;
 }
 function copyPrompt(q,answer) {
   const lines=["IPA情報処理技術者試験の次の問題を解説してください。",`問題：${sourceLabel(q)}`,
-    `参照資料：${IS_ORIGINAL_MOCK?q.referenceUrl:q.sourceQuestionUrl}`, "【問題】",q.question||"出典の問題ページを確認してください。",
-    "【原文の選択肢】",...(q.choices.length===4?q.choices.map((text,i)=>`${LABELS[i]} ${text}`):["原文の画像等を出典で確認してください。"]),
+    "【問題】",q.question||"本文未収録。採点を保留してください。",
+    "【原文の選択肢】",...(q.choices.length===4?q.choices.map((text,i)=>`${LABELS[i]} ${text}`):["画像や選択肢が未収録。採点を保留してください。"]),
     `【正解】${choiceName(q,q.correctLabel)}`,`【私の回答】${choiceName(q,answer)}`,
     "正答の根拠、全選択肢の誤り、背景知識と類題への対応を説明してください。"];
   if(IS_ORIGINAL_MOCK)lines.push(`【作成時の解説（参考）】${q.explanation}`,"この問題は非公式オリジナル予想問題です。改修箇所の再査読は未実施のため、必要に応じて根拠を確認してください。");
-  if(q.qaTier!=="text")lines.push("注意：この問題は図表・数式・画像の再現が未検証です。出典と照合してください。");
+  if(q.qaTier!=="text")lines.push("注意：この問題は図表・数式・画像の再現が未検証です。採点を鵜呑みにしないでください。");
   return lines.join("\n");
 }
 function showResult() {
@@ -320,12 +316,10 @@ function showResult() {
     state.progress[q.id]=hit?Math.min(3,prev+1):0;
     const li=document.createElement("li");li.className="ipa-result-entry";
     const heading=document.createElement("h3");heading.textContent=`問${i+1} ${hit?"○ 正解":"× 不正解"} / ${questionLabel(q)}`;
-    const question=document.createElement("p");question.textContent=q.question||"本文・選択肢は出典ページで確認してください。";
+    const question=document.createElement("p");question.textContent=q.question||"本文・選択肢が未収録です。";
     const correct=document.createElement("p");correct.className="ipa-choice-correct";correct.textContent=`正解：${choiceName(q,q.correctLabel)}`;
     const submitted=document.createElement("p");submitted.className=hit?"":"ipa-choice-wrong";submitted.textContent=`回答：${choiceName(q,answer)}`;
-    const citation=document.createElement("p");citation.className="ipa-source";
-    citation.append(sourceAnchor(q, IS_ORIGINAL_MOCK ? "参考：IPAシラバス案（設問はオリジナル）" : `出典：${sourceLabel(q)}（SCドットコム）`));
-    li.append(heading,question,correct,submitted,citation);
+    li.append(heading,question,correct,submitted);
     if(IS_ORIGINAL_MOCK) {
       const explanation=document.createElement("p");
       explanation.textContent=`解説（オリジナル問題）：${q.explanation}`;
@@ -334,8 +328,8 @@ function showResult() {
     if(q.qaTier!=="text"){
       const caveat=document.createElement("p");caveat.className="ipa-label-small";
       caveat.textContent=q.qaTier==="reference"
-        ?"原文の選択肢・画像は未収録。出典を確認したうえで採点結果を利用してください。"
-        :"図表・数式・一部の選択肢が未検証です。出典で照合してください。";
+        ?"本文・選択肢未収録。採点結果は利用できません。"
+        :"図表・数式・一部の選択肢が未検証のため、解答は参考扱いです。";
       li.append(caveat);
     }
     const copy=document.createElement("button");copy.type="button";copy.className="ipa-action";copy.textContent="生成AI相談プロンプトをコピー";
@@ -347,16 +341,16 @@ function showResult() {
   el("score-percent").textContent=`正答率 ${Math.round(100*score/state.questions.length)}%`;
   el("score-sub").textContent=IS_ORIGINAL_MOCK
     ? "今回の結果を進捗に記録しました。非公式の予想問題です。最終改修分の独立再査読は未実施です。"
-    : "今回の結果を進捗に記録しました。出典確認が必要な問題は元ページと照合してください。";
+    : "今回の結果を進捗に記録しました。未検証問題の解答は参考扱いです。";
   window.IPA_SESSION_AI?.render(state.questions.map(q=>{
     const answer=state.answers[q.id];
     const index=LABELS.indexOf(q.correctLabel);
     return {
       label:sourceLabel(q),category:q.field||q.genre||"共通・基礎知識",
-      question:q.question||"出典の原文を確認してください。",
+      question:q.question||"設問が未収録です。",
       answer:choiceName(q,answer),expected:choiceName(q,q.correctLabel),
       correct:answer===q.correctLabel,explanation:q.explanation||"",
-      caveat:q.qaTier!=="text"?"図表・画像等の再現が不完全なため原典照合が必要":""
+      caveat:q.qaTier!=="text"?"図表・画像等の再現が未検証。採点は参考扱い":""
     };
   }), PAGE_CONFIG.title||"IPA科目A");
   showScreen("screen-result");
@@ -393,9 +387,10 @@ async function init() {
     state.allQuestions=questions;
     el("data-summary").textContent=IS_ORIGINAL_MOCK
       ? `オリジナル予想問題 ${questions.length}問を収録（独立査読後に改修。最終改修分の再査読は未実施）。`
-      : `収録 ${questions.length}問（要出典照合 ${questions.filter(q=>q.qaTier==="review").length}問・本文/選択肢未取得 ${questions.filter(q=>q.qaTier==="reference").length}問）。`;
+      : `登録 ${questions.length}問（通常出題 ${questions.filter(q=>q.qaTier==="text").length}問／要確認 ${questions.filter(q=>q.qaTier==="review").length}問／本文欠落 ${questions.filter(q=>q.qaTier==="reference").length}問）。未取得の問題は出題しません。`;
     state.progress=loadProgress();
     renderExams();renderGenres();renderFields();renderMastery();updateAvailability();
+    el("include-unverified")?.addEventListener("change",()=>{renderMastery();updateAvailability();});
   } catch(error){showError(`問題を読み込めませんでした：${error.message}`);el("start-btn").disabled=true;}
   el("start-btn").addEventListener("click",startExam);
   el("next-btn").addEventListener("click",next);

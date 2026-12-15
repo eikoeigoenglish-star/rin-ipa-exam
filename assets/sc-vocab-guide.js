@@ -71,22 +71,7 @@
     section.append(elt("p","",content));
     card.append(section);
   }
-  function addReferences(card,urls) {
-    const valid=urls.filter(url=>{
-      try{return ["https:","http:"].includes(new URL(url).protocol);}
-      catch(_){return false;}
-    });
-    if(!valid.length)return;
-    const details=elt("details","reference-area");
-    const summary=elt("summary","",`参考資料（${valid.length}件）`);
-    const list=elt("ul","reference-list");
-    for(const [index,url] of valid.entries()){
-      const li=elt("li","");const a=elt("a","",`資料${index+1}：${url}`);
-      a.href=url;a.target="_blank";a.rel="noopener noreferrer";
-      li.append(a);list.append(li);
-    }
-    details.append(summary,list);card.append(details);
-  }
+  
   function renderTerms(){
     const start=(state.page-1)*PAGE_SIZE;
     const group=state.entries.slice(start,start+PAGE_SIZE);
@@ -106,7 +91,7 @@
       addSection(li,"定義",item.definition,"definition");
       addSection(li,"詳しい解説",item.explanation,"explanation");
       addSection(li,"類似語との違い",item.distinction,"distinction");
-      addReferences(li,item.referenceUrls);
+      // 外部出典リンクは表示しない。
       fragment.append(li);
     }
     list.append(fragment);

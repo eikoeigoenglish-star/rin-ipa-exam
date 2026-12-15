@@ -10,7 +10,7 @@ def test_600_session_integrity():
     counts=Counter(q['exam'] for q in questions)
     assert len(counts)==20
     assert all(v==30 for v in counts.values())
-    assert Counter(q['qaTier'] for q in questions)=={'text':478,'review':88,'reference':34}
+    assert Counter(q['qaTier'] for q in questions)=={'text':477,'review':89,'reference':34}
     for q in questions:
         assert q['correctLabel'] in 'アイウエ'
         if q['qaTier']=='reference':

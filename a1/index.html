@@ -11,7 +11,7 @@
     .ipa-note{font-size:.9rem;line-height:1.7;color:#bcbcc5;margin:12px 0}
     .ipa-notice{border-left:3px solid #d3aa71;padding:10px 14px;background:#2d2925;border-radius:4px;line-height:1.7}
     .ipa-source{font-size:.85rem;color:#bfbfc6;margin-top:16px}
-    .ipa-source a{color:#c1b0ed;text-decoration:underline;overflow-wrap:anywhere}
+    
     .ipa-result-entry{border:1px solid #41414b;background:#1a1a21;padding:18px;border-radius:12px;margin-bottom:13px;line-height:1.7}
     .ipa-result-entry h3{font-size:1rem;margin:0 0 12px}
     .ipa-result-entry p{margin:6px 0}
@@ -78,6 +78,11 @@
     <input type="checkbox" id="stage-triple" name="stage" value="triple" checked><label class="chip" for="stage-triple">トリプル<span class="chip-count" id="chip-count-triple">0</span></label>
    </div>
   </section>
+  <section class="panel" aria-labelledby="quality-heading">
+   <div class="panel-head"><h2 id="quality-heading" class="panel-title">問題品質</h2></div>
+   <div class="chip-group"><input type="checkbox" id="include-unverified"><label class="chip" for="include-unverified">未検証の図表・数式問題も含める（非推奨）</label></div>
+   <p class="ipa-note">図表や選択肢が欠落した可能性があるため、通常は除外します。本文・選択肢が未取得の問題は選択しても出題されません。</p>
+  </section>
   <section class="panel" aria-labelledby="count-heading">
    <div class="panel-head"><h2 id="count-heading" class="panel-title">出題問数</h2><p class="panel-note" id="count-availability"></p></div>
    <div class="chip-group" role="radiogroup" aria-labelledby="count-heading">
@@ -99,7 +104,7 @@
   </section>
   <div id="start-error" class="alert" role="alert" hidden></div>
   <button type="button" id="start-btn" class="btn-primary btn-block">開始する</button>
-  <p class="ipa-note ipa-notice"><span id="data-summary">20回600問を収録。</span> 図表・数式・画像選択肢は未検証の問題があります。本文を抽出できない問題は出典ページを参照して回答できます。</p>
+  <p class="ipa-note ipa-notice"><span id="data-summary">20回600問を収録。</span> 図表・数式・画像選択肢は未検証の問題があります。未取得の問題は出題しません。図表等の未検証問題は初期設定で出題対象から外しています。</p>
  </main>
  <main id="screen-quiz" class="screen" hidden>
   <div class="quiz-top"><p class="quiz-meta"><span id="question-meta"></span><span id="question-stage" class="stage-tag"></span></p><p id="question-counter" class="quiz-counter"></p></div>
@@ -118,9 +123,9 @@
   <section aria-label="各問題の結果"><ol id="result-list" class="result-list"></ol></section>
   <button id="back-to-start-btn" type="button" class="btn-secondary btn-block">スタート画面に戻る</button>
  </main>
- <footer class="app-footer"><p>IPA 科目A-1 四択トレーニング • V5.3（600問版）• IPA非公式</p><p>過去問題の著作権はIPA等の権利者に帰属します。出典は各設問に表示します。</p></footer>
+ <footer class="app-footer"><p>IPA 科目A-1 四択トレーニング • V5.3（600問版）• IPA非公式</p><p>過去問題の著作権はIPA等の権利者に帰属します。年度・期・問題番号を表示します（外部出典リンクなし）。</p></footer>
 </div>
 <script src="../assets/exam-config.js?v=0.5.4"></script>
 <script src="../assets/session-ai.js?v=5.12.0"></script>
-<script src="../assets/app.js?v=5.12.0"></script>
+<script src="../assets/app.js?v=5.13.0"></script>
 </body></html>
