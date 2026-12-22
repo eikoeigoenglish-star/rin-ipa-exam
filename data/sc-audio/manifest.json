@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "module": "SC音声学習",
+  "fields": [
+    {
+      "id": "01",
+      "name": "暗号・PKI",
+      "parts": [
+        {
+          "id": "SC01-1",
+          "label": "前半",
+          "file": "SC01-1.m4a",
+          "durationSec": 1732
+        },
+        {
+          "id": "SC01-2",
+          "label": "後半",
+          "file": "SC01-2.m4a",
+          "durationSec": 1408
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "name": "認証・認可",
+      "parts": [
+        {
+          "id": "SC02-1",
+          "label": "前半",
+          "file": "SC02-1.m4a",
+          "durationSec": 1527
+        },
+        {
+          "id": "SC02-2",
+          "label": "後半",
+          "file": "SC02-2.m4a",
+          "durationSec": 1817
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "name": "ネットワーク",
+      "parts": [
+        {
+          "id": "SC03-1",
+          "label": "前半",
+          "file": "SC03-1.m4a",
+          "durationSec": 1140
+        },
+        {
+          "id": "SC03-2",
+          "label": "後半",
+          "file": "SC03-2.m4a",
+          "durationSec": 1449
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "name": "攻撃手法・脆弱性",
+      "parts": [
+        {
+          "id": "SC04-1",
+          "label": "前半",
+          "file": "SC04-1.m4a",
+          "durationSec": 1467
+        },
+        {
+          "id": "SC04-2",
+          "label": "後半",
+          "file": "SC04-2.m4a",
+          "durationSec": 1006
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "name": "セキュア設計・開発",
+      "parts": [
+        {
+          "id": "SC05-1",
+          "label": "前半",
+          "file": "SC05-1.m4a",
+          "durationSec": 1074
+        },
+        {
+          "id": "SC05-2",
+          "label": "後半",
+          "file": "SC05-2.m4a",
+          "durationSec": 1498
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "name": "監視・インシデント対応",
+      "parts": [
+        {
+          "id": "SC06-1",
+          "label": "前半",
+          "file": "SC06-1.m4a",
+          "durationSec": 1701
+        },
+        {
+          "id": "SC06-2",
+          "label": "後半",
+          "file": "SC06-2.m4a",
+          "durationSec": 1440
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "name": "ガバナンス",
+      "parts": [
+        {
+          "id": "SC07-1",
+          "label": "前半",
+          "file": "SC07-1.m4a",
+          "durationSec": 1198
+        },
+        {
+          "id": "SC07-2",
+          "label": "後半",
+          "file": "SC07-2.m4a",
+          "durationSec": 1102
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "name": "IT基礎・周辺技術",
+      "parts": [
+        {
+          "id": "SC08-1",
+          "label": "前半",
+          "file": "SC08-1.m4a",
+          "durationSec": 1005
+        },
+        {
+          "id": "SC08-2",
+          "label": "後半",
+          "file": "SC08-2.m4a",
+          "durationSec": 1161
+        }
+      ]
+    }
+  ]
+}
