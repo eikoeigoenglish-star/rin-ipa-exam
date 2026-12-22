@@ -1,4 +1,4 @@
-# IPA高度試験対策 | GitHub Pages 対応 V5.10
+# IPA高度試験対策 | GitHub Pages 対応 V5.14
 
 このリポジトリは、SCとプロフェッショナル（データ・AI）のA-1/A-2/B学習サイトです。共通A-1（600問）、SC A-2（500問）、データ・AI A-2（230問）を実装済み。**SC科目Bはオリジナル模試第1回（12大問・20設問）を追加**しました。全10回・200設問は制作計画であり、第2〜10回の問題データは未収録です。データ・AI科目Bは準備中です。既存A-1/A-2の学習ロジック・データ・進捗キーは維持しています。
 
@@ -14,6 +14,7 @@ GitHubの **Settings → Pages → Build and deployment → Deploy from a branch
 - 共通A-1: `https://eikoeigoenglish-star.github.io/rin-ipa-exam/a1/`
 - SC A-2: `https://eikoeigoenglish-star.github.io/rin-ipa-exam/sc/a2.html`（500問・利用可能）
 - SC B: `https://eikoeigoenglish-star.github.io/rin-ipa-exam/sc/b.html`（オリジナル模試 第1回・20設問 利用可能）
+- SC音声学習: `https://eikoeigoenglish-star.github.io/rin-ipa-exam/sc/audio.html`（8分野・前半／後半の16音声）
 - PD データ・AI A-2: `https://eikoeigoenglish-star.github.io/rin-ipa-exam/pd/data-ai/a2.html`（8分野選択・オリジナル230問（10回×23問））
 - PD データ・AI B: `https://eikoeigoenglish-star.github.io/rin-ipa-exam/pd/data-ai/b.html`（準備中）
 
@@ -27,6 +28,7 @@ rin-ipa-exam/
 ├── a1/index.html              # 共通A-1（完成済み）
 ├── sc/a2.html                 # SC A-2（500問）
 ├── sc/b.html                  # SC B（第1回・20設問）
+├── sc/audio.html              # SC音声学習（8分野×前半／後半）
 ├── pd/data-ai/a2.html         # PDデータ・AI A-2（改修版230問・10回×23問）
 ├── pd/data-ai/b.html          # PDデータ・AI B（準備中）
 ├── assets/
@@ -43,6 +45,7 @@ rin-ipa-exam/
 │   ├── sc-b/manifest.json     # 収録回の一覧（現在mock01のみ）
 │   ├── sc-b/mock01/cases.json # 第1回の共通事例12本
 │   ├── sc-b/mock01/questions.json # 第1回の独立設問20問
+│   ├── sc-audio/              # 音声16ファイル（.m4a）と対応表 manifest.json
 │   ├── pd-ai-a2/questions.json # 8分野・230問（10回×23問）
 │   └── pd-ai-b/
 ├── qa/                        # 600問点検表、要確認122問のリスト
@@ -178,3 +181,14 @@ node --check assets/app.js
 - A-1とSC A-2では本文欠落54問を常に出題対象外、図表・数式等の要確認130問を初期設定で除外（明示的に許可した場合のみ出題可）。学習履歴の保存キーは既存のままです。
 - A-1の8問で数式の上付き・下付きの表示崩れを補正。A-1 2024秋問10は表がないため要確認区分に移行。SC A-2 2016春問9の明白な誤字を補正。
 - 詳細と修復できなかった184件のリストは `qa/2026-12-15-audit/` を確認してください。**原典の全問目視照合は未実施です**。正常扱いの問題も正確性を保証しません。
+
+
+## V5.14（2026-12-23） SC音声学習を追加
+
+- `sc/audio.html` で、8分野×前半／後半の16音声を再生できます。画面の処理は `assets/sc-audio.js`、見た目は `assets/sc-audio.css` に分離しています。
+- 音声と対応表は `data/sc-audio/` にあります。分野名・前半／後半・ファイル名・再生順は `manifest.json` で管理し、記載順が自動連続再生の順番になります。音声を差し替えるときは `file` と `durationSec`（一覧に表示する秒数）も更新してください。
+- 再生位置は専用キー `ipa-sc-audio-progress-v1` に音声ごとに保存します（再生中は約5秒ごと、および一時停止・移動・切り替え・ページを離れるとき）。既存の学習進捗キーは読み書きしません。
+- 再生速度・ループ・自動連続再生の設定は保存せず、ページを開くたびに1.0倍・オフ・オフに戻ります。
+- 音声ファイル名は `SC01-1.m4a`（分野番号-1が前半、-2が後半）の英数字だけにしています。日本語の分野名は `manifest.json` で対応付けます。日本語名は濁点の内部表現の違いでURLが変わり、404になることがあるためです。
+- `start_local.py` にRange要求（部分取得）への応答を追加しました。音声のシークに必要なためです。`python3 -m http.server` はRange非対応で、音声の再生はできてもシークと途中再開ができません。音声ページの確認には `python3 start_local.py` を使ってください。
+- 検査: `python3 -m pytest -q tests/test_sc_audio.py`

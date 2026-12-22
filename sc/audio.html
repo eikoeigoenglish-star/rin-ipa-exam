@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101014">
+<meta name="description" content="SC音声学習。情報処理安全確保支援士の8分野を、前半・後半の音声教材で学べます。">
+<title>SC音声学習｜8分野・前半／後半</title>
+<link rel="stylesheet" href="../assets/portal.css?v=5.14.0">
+<link rel="stylesheet" href="../assets/sc-audio.css?v=5.14.0">
+<script src="../assets/sc-audio.js?v=5.14.0" defer></script>
+</head>
+<body>
+<div class="wrap audio-wrap">
+  <a class="back" href="../index.html">← IPA高度試験対策トップ</a>
+  <header class="audio-header">
+    <p class="eyebrow">IPA EXAM / SC / AUDIO</p>
+    <h1>SC音声学習</h1>
+    <p class="audio-lead">8分野を前半・後半に分けた音声教材です。教材を押すと再生が始まり、次回は続きから聴けます。</p>
+  </header>
+  <main id="main-content">
+    <section class="audio-settings" aria-labelledby="settings-title">
+      <h2 id="settings-title">再生設定</h2>
+      <fieldset class="speed">
+        <legend>再生速度</legend>
+        <div class="speed-options">
+          <label><input type="radio" name="speed" value="0.75"><span>0.75倍</span></label>
+          <label><input type="radio" name="speed" value="1" checked><span>1.0倍</span></label>
+          <label><input type="radio" name="speed" value="1.25"><span>1.25倍</span></label>
+          <label><input type="radio" name="speed" value="1.5"><span>1.5倍</span></label>
+          <label><input type="radio" name="speed" value="1.75"><span>1.75倍</span></label>
+          <label><input type="radio" name="speed" value="2"><span>2.0倍</span></label>
+        </div>
+      </fieldset>
+      <div class="switches">
+        <button type="button" class="switch" id="loop-switch" role="switch" aria-checked="false" aria-labelledby="loop-name" aria-describedby="loop-desc">
+          <span class="switch-text"><strong id="loop-name">1ファイルをループ</strong><small id="loop-desc">選択中の音声を繰り返す</small></span>
+          <span class="switch-state" aria-hidden="true">オフ</span>
+        </button>
+        <button type="button" class="switch" id="auto-switch" role="switch" aria-checked="false" aria-labelledby="auto-name" aria-describedby="auto-desc">
+          <span class="switch-text"><strong id="auto-name">自動連続再生</strong><small id="auto-desc">終わったら次の音声へ進む</small></span>
+          <span class="switch-state" aria-hidden="true">オフ</span>
+        </button>
+      </div>
+      <p id="priority-note" class="priority-note" role="status"></p>
+    </section>
+
+    <section class="audio-list" aria-labelledby="list-title">
+      <h2 id="list-title">教材一覧</h2>
+      <p id="list-status" class="list-status" role="status">教材一覧を読み込んでいます…</p>
+      <ul id="field-list" class="field-list"></ul>
+    </section>
+
+    <section class="dock" id="player" aria-labelledby="player-title" hidden>
+      <div class="dock-head">
+        <h2 id="player-title"></h2>
+        <p id="player-status" class="player-status" role="status"></p>
+      </div>
+      <div class="seek">
+        <input id="seek" type="range" min="0" max="0" step="1" value="0" aria-label="再生位置" disabled>
+        <div class="times"><span id="time-current">0:00</span><span id="time-speed">1.0倍</span><span id="time-total">--:--</span></div>
+      </div>
+      <div class="transport">
+        <button type="button" class="skip" id="back-button">10秒戻し</button>
+        <button type="button" class="play" id="play-button" aria-label="再生">
+          <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+          <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+        </button>
+        <button type="button" class="skip" id="forward-button">10秒送り</button>
+      </div>
+      <audio id="audio" preload="metadata"></audio>
+    </section>
+  </main>
+  <footer>IPA非公式学習サイト。再生位置はこの端末のブラウザにだけ保存されます。</footer>
+</div>
+</body>
+</html>
