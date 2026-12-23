@@ -2,13 +2,13 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#101014">
 <meta name="description" content="SC音声学習。情報処理安全確保支援士の8分野を、前半・後半の音声教材で学べます。">
 <title>SC音声学習｜8分野・前半／後半</title>
-<link rel="stylesheet" href="../assets/portal.css?v=5.14.0">
-<link rel="stylesheet" href="../assets/sc-audio.css?v=5.14.0">
-<script src="../assets/sc-audio.js?v=5.14.0" defer></script>
+<link rel="stylesheet" href="../assets/portal.css?v=5.15.0">
+<link rel="stylesheet" href="../assets/sc-audio.css?v=5.15.0">
+<script src="../assets/sc-audio.js?v=5.15.0" defer></script>
 </head>
 <body>
 <div class="wrap audio-wrap">
@@ -19,59 +19,75 @@
     <p class="audio-lead">8分野を前半・後半に分けた音声教材です。教材を押すと再生が始まり、次回は続きから聴けます。</p>
   </header>
   <main id="main-content">
-    <section class="audio-settings" aria-labelledby="settings-title">
-      <h2 id="settings-title">再生設定</h2>
-      <fieldset class="speed">
-        <legend>再生速度</legend>
-        <div class="speed-options">
-          <label><input type="radio" name="speed" value="0.75"><span>0.75倍</span></label>
-          <label><input type="radio" name="speed" value="1" checked><span>1.0倍</span></label>
-          <label><input type="radio" name="speed" value="1.25"><span>1.25倍</span></label>
-          <label><input type="radio" name="speed" value="1.5"><span>1.5倍</span></label>
-          <label><input type="radio" name="speed" value="1.75"><span>1.75倍</span></label>
-          <label><input type="radio" name="speed" value="2"><span>2.0倍</span></label>
-        </div>
-      </fieldset>
-      <div class="switches">
-        <button type="button" class="switch" id="loop-switch" role="switch" aria-checked="false" aria-labelledby="loop-name" aria-describedby="loop-desc">
-          <span class="switch-text"><strong id="loop-name">1ファイルをループ</strong><small id="loop-desc">選択中の音声を繰り返す</small></span>
-          <span class="switch-state" aria-hidden="true">オフ</span>
-        </button>
-        <button type="button" class="switch" id="auto-switch" role="switch" aria-checked="false" aria-labelledby="auto-name" aria-describedby="auto-desc">
-          <span class="switch-text"><strong id="auto-name">自動連続再生</strong><small id="auto-desc">終わったら次の音声へ進む</small></span>
-          <span class="switch-state" aria-hidden="true">オフ</span>
-        </button>
-      </div>
-      <p id="priority-note" class="priority-note" role="status"></p>
-    </section>
-
     <section class="audio-list" aria-labelledby="list-title">
       <h2 id="list-title">教材一覧</h2>
       <p id="list-status" class="list-status" role="status">教材一覧を読み込んでいます…</p>
       <ul id="field-list" class="field-list"></ul>
     </section>
-
-    <section class="dock" id="player" aria-labelledby="player-title" hidden>
-      <div class="dock-head">
-        <h2 id="player-title"></h2>
-        <p id="player-status" class="player-status" role="status"></p>
-      </div>
-      <div class="seek">
-        <input id="seek" type="range" min="0" max="0" step="1" value="0" aria-label="再生位置" disabled>
-        <div class="times"><span id="time-current">0:00</span><span id="time-speed">1.0倍</span><span id="time-total">--:--</span></div>
-      </div>
-      <div class="transport">
-        <button type="button" class="skip" id="back-button">10秒戻し</button>
-        <button type="button" class="play" id="play-button" aria-label="再生">
-          <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-          <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
-        </button>
-        <button type="button" class="skip" id="forward-button">10秒送り</button>
-      </div>
-      <audio id="audio" preload="metadata"></audio>
-    </section>
   </main>
   <footer>IPA非公式学習サイト。再生位置はこの端末のブラウザにだけ保存されます。</footer>
+  <section class="dock-area" id="player" aria-labelledby="player-title" hidden>
+    <div class="dock" id="dock">
+      <div class="dock-head">
+        <h2 id="player-title"><span id="title-field"></span><span id="title-part"></span></h2>
+        <p id="player-status" class="player-status" role="status"></p>
+      </div>
+      <div class="controls" role="group" aria-label="再生の操作">
+        <button type="button" class="control" id="speed-button" aria-haspopup="menu" aria-expanded="false" aria-controls="speed-menu">
+          <span class="speed-value" id="speed-value">1.0×</span><span class="caption" aria-hidden="true">速度</span>
+        </button>
+        <div class="transport">
+          <button type="button" class="control skip" id="back-button" aria-label="10秒戻し">
+            <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5a8 8 0 1 1-8 8M15.2 1.8 12 5l3.2 3.2"/><text x="12" y="15.9">10</text></svg>
+          </button>
+          <button type="button" class="play" id="play-button" aria-label="再生">
+            <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+          </button>
+          <button type="button" class="control skip" id="forward-button" aria-label="10秒送り">
+            <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5a8 8 0 1 0 8 8M8.8 1.8 12 5 8.8 8.2"/><text x="12" y="15.9">10</text></svg>
+          </button>
+        </div>
+        <div class="toggles">
+          <button type="button" class="control toggle" id="loop-switch" role="switch" aria-checked="false" aria-label="1ファイルのループ" aria-describedby="loop-desc">
+            <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m17 2 4 4-4 4M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4M21 13v2a3 3 0 0 1-3 3H3"/><text x="12" y="15.4">1</text></svg>
+            <span class="caption" aria-hidden="true">ループ</span><svg class="check" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8"/><path d="M4.5 8.2 7 10.7l4.6-5"/></svg>
+          </button>
+          <button type="button" class="control toggle" id="auto-switch" role="switch" aria-checked="false" aria-label="自動連続再生" aria-describedby="auto-desc">
+            <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M3 12h8M3 19h8"/><path class="solid" d="m14.5 10 7.5 5-7.5 5z"/></svg>
+            <span class="caption" id="auto-caption" aria-hidden="true">連続再生</span><svg class="check" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8"/><path d="M4.5 8.2 7 10.7l4.6-5"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="seek">
+        <span id="time-current">0:00</span>
+        <input id="seek" type="range" min="0" max="0" step="1" value="0" aria-label="再生位置" disabled>
+        <span id="time-total">--:--</span>
+        <button type="button" class="control volume" id="volume-button" aria-expanded="false" aria-controls="volume-panel">
+          <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path class="solid" d="M3 9v6h4l5 4V5L7 9z"/><path class="when-on" d="M15.5 9a4.2 4.2 0 0 1 0 6"/><path class="when-loud" d="M18.2 6.3a8 8 0 0 1 0 11.4"/><path class="when-muted" d="m16 9.5 5 5m0-5-5 5"/></svg>
+        </button>
+        <div class="volume-panel" id="volume-panel" role="group" aria-label="音量の調整" hidden>
+          <button type="button" class="mute" id="mute-button" aria-pressed="false">消音</button>
+          <input id="volume" type="range" min="0" max="100" step="5" value="100" aria-label="音量">
+          <span id="volume-value" aria-hidden="true">100%</span>
+          <p id="volume-note" hidden>この端末では、音量は本体のボタンで調整してください。</p>
+        </div>
+      </div>
+      <div class="speed-menu" id="speed-menu" role="menu" aria-label="再生速度" hidden>
+        <button type="button" role="menuitemradio" aria-checked="false" tabindex="-1" data-rate="0.75">0.75×</button>
+        <button type="button" role="menuitemradio" aria-checked="true" tabindex="-1" data-rate="1">1.0×</button>
+        <button type="button" role="menuitemradio" aria-checked="false" tabindex="-1" data-rate="1.25">1.25×</button>
+        <button type="button" role="menuitemradio" aria-checked="false" tabindex="-1" data-rate="1.5">1.5×</button>
+        <button type="button" role="menuitemradio" aria-checked="false" tabindex="-1" data-rate="1.75">1.75×</button>
+        <button type="button" role="menuitemradio" aria-checked="false" tabindex="-1" data-rate="2">2.0×</button>
+      </div>
+      <div class="tip" id="player-tip" aria-hidden="true" hidden></div>
+    </div>
+    <span id="loop-desc" class="sr-only"></span>
+    <span id="auto-desc" class="sr-only"></span>
+    <p id="priority-note" class="sr-only" role="status"></p>
+    <audio id="audio" preload="metadata"></audio>
+  </section>
 </div>
 </body>
 </html>

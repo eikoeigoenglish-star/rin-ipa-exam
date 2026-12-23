@@ -1,5 +1,6 @@
 """SC音声学習: 教材の対応関係・相対パス・保存キーの静的検査。"""
 import json
+import re
 from pathlib import Path
 from urllib.parse import unquote
 
@@ -59,3 +60,13 @@ def test_storage_key_is_separate_from_existing_modules():
     for other in (ROOT / 'assets').glob('*.js'):
         if other.name != 'sc-audio.js':
             assert key not in other.read_text(encoding='utf-8'), other.name
+
+
+def test_all_playback_controls_are_inside_the_player():
+    page = (ROOT / 'sc/audio.html').read_text(encoding='utf-8')
+    assert '再生設定' not in page
+    player = page[page.index('id="player"'):page.index('</body>')]
+    for control in ('back-button', 'play-button', 'forward-button', 'speed-button', 'loop-switch', 'auto-switch', 'seek',
+                    'volume-button', 'volume'):
+        assert page.count(f'id="{control}"') == 1 and f'id="{control}"' in player
+    assert re.findall(r'data-rate="([\d.]+)"', player) == ['0.75', '1', '1.25', '1.5', '1.75', '2']

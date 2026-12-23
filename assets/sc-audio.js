@@ -1,4 +1,4 @@
-/* SC audio player V5.14: standalone module. Uses its own storage key only. */
+/* SC audio player V5.15: standalone module. Uses its own storage key only. */
 (() => {
   "use strict";
   const DATA_DIR = "../data/sc-audio/";
@@ -21,6 +21,7 @@
   let seekBlocked = false;    // 配信元が部分取得に非対応
   let scrubbing = false;
   let lastSaved = 0;
+  let rate = 1;
   let waitingTimer = 0;
   const errorIds = new Set();
 
@@ -95,7 +96,7 @@
     return `${Math.floor(s / 60)}分${s % 60}秒`;
   }
   const fullName = (track) => `${track.fieldId} ${track.fieldName} ${track.label}`;
-  const speedLabel = (rate) => `${Number.isInteger(rate) ? rate.toFixed(1) : rate}倍`;
+  const speedLabel = (value) => `${Number.isInteger(value) ? value.toFixed(1) : value}×`;
 
   function setStatus(text, isError = false) {
     clearTimeout(waitingTimer);
@@ -122,6 +123,8 @@
     const playing = !audio.paused && !audio.ended;
     playButton.classList.toggle("is-playing", playing);
     playButton.setAttribute("aria-label", playing ? "一時停止" : "再生");
+    $("dock").classList.toggle("is-playing", playing);
+    refreshTip();
     if (tracks[index]) renderTrack(tracks[index]);
     if ("mediaSession" in navigator) navigator.mediaSession.playbackState = playing ? "playing" : "paused";
   }
@@ -158,7 +161,9 @@
     errorIds.delete(track.id);
     pending = lastPosition = savedPosition(track);
     updateStore((store) => { store.lastTrack = track.id; });
-    $("player-title").textContent = fullName(track);
+    $("title-field").textContent = `${track.fieldId} ${track.fieldName}`;
+    $("title-part").textContent = ` ${track.label}`;
+    $("player-title").title = fullName(track);
     openSource();
     tracks.forEach(renderTrack);
     setMediaMetadata(track);
@@ -212,10 +217,11 @@
     setStatus("この配信環境では再生位置を移動できません。start_local.py か GitHub Pages で開いてください。", true);
   }
   function applyRate() {
-    const rate = Number(document.querySelector('input[name="speed"]:checked')?.value) || 1;
     audio.defaultPlaybackRate = rate;
     audio.playbackRate = rate;
-    $("time-speed").textContent = speedLabel(rate);
+    $("speed-value").textContent = speedLabel(rate);
+    $("speed-button").setAttribute("aria-label", `再生速度 ${speedLabel(rate)}`);
+    speedItems().forEach((item) => item.setAttribute("aria-checked", String(Number(item.dataset.rate) === rate)));
     updatePositionState();
   }
 
@@ -263,7 +269,7 @@
       updatePositionState();
       // 自動再生できなかった旨の案内が出ているときは消さない
       if (audio.paused && !$("player-status").classList.contains("is-error")) {
-        setStatus(pending > 0 ? `${clock(pending)} から再開できます` : "再生できます");
+        setStatus(pending > 0 ? `${clock(pending)} から再開` : "再生できます");
       }
       renderTrack(tracks[index]);
     });
@@ -348,16 +354,18 @@
       seek.addEventListener(name, () => setTimeout(() => { scrubbing = false; }, 300));
     }
 
-    document.querySelectorAll('input[name="speed"]').forEach((input) => input.addEventListener("change", applyRate));
+    setupSpeedMenu();
+    setupVolume();
+    setupTips();
     for (const id of ["loop-switch", "auto-switch"]) {
-      $(id).addEventListener("click", () => setSwitch(id, !isOn(id)));
+      $(id).addEventListener("click", () => { setSwitch(id, !isOn(id)); showTip($(id), 3000); });
       setSwitch(id, false);
     }
 
     document.addEventListener("keydown", (event) => {
       if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey || index < 0) return;
       const target = event.target;
-      if (target.closest("input")) return;
+      if (target.closest("input,[role=menu],.volume-panel")) return;
       if (event.key === " " && !target.closest("button,a")) {
         event.preventDefault();
         if (!event.repeat) togglePlayback();
@@ -371,12 +379,169 @@
     document.addEventListener("visibilitychange", () => { if (document.hidden) savePosition(); });
   }
   function setSwitch(id, on) {
-    const button = $(id);
-    button.setAttribute("aria-checked", String(on));
-    button.querySelector(".switch-state").textContent = on ? "オン" : "オフ";
-    audio.loop = isOn("loop-switch");
-    $("priority-note").textContent = isOn("loop-switch") && isOn("auto-switch")
-      ? "両方オンのときはループを優先します。次の音声へは進みません。" : "";
+    $(id).setAttribute("aria-checked", String(on));
+    const loop = isOn("loop-switch");
+    const waiting = loop && isOn("auto-switch");
+    audio.loop = loop;
+    $("loop-desc").textContent = "選択中の音声を繰り返します";
+    $("auto-desc").textContent = waiting ? "ループを優先中のため待機しています" : "終わったら次の音声へ進みます";
+    $("auto-caption").textContent = waiting ? "待機中" : "連続再生";
+    $("auto-switch").classList.toggle("is-waiting", waiting);
+    $("priority-note").textContent = waiting ? "両方オンのときはループを優先します。次の音声へは進みません。" : "";
+  }
+
+  /* ---------- 速度メニュー ---------- */
+  const speedItems = () => [...$("speed-menu").querySelectorAll("[role=menuitemradio]")];
+  function openSpeedMenu() {
+    hideTip();
+    $("speed-menu").hidden = false;
+    $("speed-button").setAttribute("aria-expanded", "true");
+    speedItems().find((item) => item.getAttribute("aria-checked") === "true").focus();
+  }
+  function closeSpeedMenu(returnFocus) {
+    if ($("speed-menu").hidden) return;
+    if (returnFocus) $("speed-button").focus({preventScroll: true});
+    $("speed-menu").hidden = true;
+    $("speed-button").setAttribute("aria-expanded", "false");
+  }
+  function setupSpeedMenu() {
+    const button = $("speed-button");
+    const menu = $("speed-menu");
+    const columns = 3; // CSSの3列×2段に合わせた上下キーの移動量
+    button.addEventListener("click", () => { if (menu.hidden) openSpeedMenu(); else closeSpeedMenu(true); });
+    button.addEventListener("keydown", (event) => {
+      if (event.key !== "ArrowUp" && event.key !== "ArrowDown") return;
+      event.preventDefault();
+      openSpeedMenu();
+    });
+    menu.addEventListener("click", (event) => {
+      const item = event.target.closest("[role=menuitemradio]");
+      if (!item) return;
+      rate = Number(item.dataset.rate);
+      applyRate();
+      closeSpeedMenu(true);
+    });
+    menu.addEventListener("keydown", (event) => {
+      const items = speedItems();
+      const now = items.indexOf(document.activeElement);
+      const moves = {ArrowRight: now + 1, ArrowLeft: now - 1, ArrowDown: now + columns, ArrowUp: now - columns, Home: 0, End: items.length - 1};
+      if (event.key === "Escape") {
+        event.preventDefault();
+        closeSpeedMenu(true);
+      } else if (event.key === "Tab") {
+        closeSpeedMenu(true); // 速度ボタンへ戻してから、通常のTab移動に任せる
+      } else if (event.key in moves) {
+        event.preventDefault();
+        items[(moves[event.key] + items.length) % items.length].focus();
+      }
+    });
+    document.addEventListener("pointerdown", (event) => {
+      if (!menu.contains(event.target) && !button.contains(event.target)) closeSpeedMenu(false);
+    });
+  }
+
+  /* ---------- 音量 ---------- */
+  function renderVolume() {
+    const percent = Math.round(audio.volume * 100);
+    const silent = audio.muted || percent === 0;
+    const button = $("volume-button");
+    button.classList.toggle("is-muted", silent);
+    button.classList.toggle("is-loud", !silent && percent >= 50);
+    button.setAttribute("aria-label", silent ? "音量 消音中" : `音量 ${percent}%`);
+    $("mute-button").setAttribute("aria-pressed", String(audio.muted));
+    $("mute-button").textContent = audio.muted ? "消音中" : "消音";
+    $("volume").value = String(percent);
+    $("volume").style.setProperty("--played", `${audio.muted ? 0 : percent}%`);
+    $("volume").setAttribute("aria-valuetext", audio.muted ? `${percent}%（消音中）` : `${percent}%`);
+    $("volume-value").textContent = `${percent}%`;
+    refreshTip();
+  }
+  // iPhone・iPadのブラウザは、Webページからの音量変更を受け付けない（消音は可能）
+  function canChangeVolume() {
+    const probe = document.createElement("audio");
+    probe.volume = 0.5;
+    return probe.volume === 0.5;
+  }
+  function closeVolumePanel(returnFocus) {
+    if ($("volume-panel").hidden) return;
+    if (returnFocus) $("volume-button").focus({preventScroll: true});
+    $("volume-panel").hidden = true;
+    $("volume-button").setAttribute("aria-expanded", "false");
+  }
+  function setupVolume() {
+    const button = $("volume-button");
+    const panel = $("volume-panel");
+    const adjustable = canChangeVolume();
+    $("volume").hidden = $("volume-value").hidden = !adjustable;
+    $("volume-note").hidden = adjustable;
+    button.addEventListener("click", () => {
+      if (!panel.hidden) { closeVolumePanel(true); return; }
+      hideTip();
+      panel.hidden = false;
+      button.setAttribute("aria-expanded", "true");
+      $(adjustable ? "volume" : "mute-button").focus({preventScroll: true});
+    });
+    $("volume").addEventListener("input", () => {
+      audio.volume = Number($("volume").value) / 100;
+      audio.muted = false;
+    });
+    $("mute-button").addEventListener("click", () => { audio.muted = !audio.muted; });
+    audio.addEventListener("volumechange", renderVolume);
+    panel.addEventListener("keydown", (event) => {
+      const last = event.target.id === (adjustable ? "volume" : "mute-button");
+      // 最後の項目からのTabは、音量ボタンへ戻してから通常の移動に任せる
+      if (event.key === "Escape" || (event.key === "Tab" && !event.shiftKey && last)) closeVolumePanel(true);
+    });
+    panel.addEventListener("focusout", (event) => {
+      const next = event.relatedTarget;
+      if (next && next !== button && !panel.contains(next)) closeVolumePanel(false);
+    });
+    document.addEventListener("pointerdown", (event) => {
+      if (!panel.contains(event.target) && !button.contains(event.target)) closeVolumePanel(false);
+    });
+    renderVolume();
+  }
+
+  /* ---------- 操作名と状態の吹き出し ---------- */
+  let tipTarget = null;
+  let tipTimer = 0;
+  function tipText(button) {
+    const name = button.getAttribute("aria-label");
+    if (button.getAttribute("role") !== "switch") return name;
+    const description = $(button.getAttribute("aria-describedby")).textContent;
+    return `${name}：${isOn(button.id) ? "オン" : "オフ"}（${description}）`;
+  }
+  function refreshTip() {
+    if (!tipTarget) return;
+    const tip = $("player-tip");
+    tip.textContent = tipText(tipTarget);
+    const dock = $("dock").getBoundingClientRect();
+    const target = tipTarget.getBoundingClientRect();
+    const center = target.left + target.width / 2 - dock.left;
+    const left = Math.max(0, Math.min(center - tip.offsetWidth / 2, dock.width - tip.offsetWidth - 2));
+    tip.style.left = `${left}px`;
+  }
+  function showTip(button, duration = 0) {
+    if (!$("speed-menu").hidden || !$("volume-panel").hidden) return;
+    clearTimeout(tipTimer);
+    tipTarget = button;
+    $("player-tip").hidden = false;
+    refreshTip();
+    if (duration) tipTimer = setTimeout(hideTip, duration);
+  }
+  function hideTip() {
+    clearTimeout(tipTimer);
+    tipTarget = null;
+    $("player-tip").hidden = true;
+  }
+  function setupTips() {
+    for (const button of $("dock").querySelectorAll(".controls button, #volume-button")) {
+      button.addEventListener("pointerenter", (event) => { if (event.pointerType === "mouse") showTip(button); });
+      button.addEventListener("pointerleave", (event) => { if (event.pointerType === "mouse") hideTip(); });
+      button.addEventListener("focus", () => { if (button.matches(":focus-visible")) showTip(button); });
+      button.addEventListener("blur", hideTip);
+    }
+    document.addEventListener("keydown", (event) => { if (event.key === "Escape") hideTip(); });
   }
 
   /* ---------- 一覧 ---------- */
