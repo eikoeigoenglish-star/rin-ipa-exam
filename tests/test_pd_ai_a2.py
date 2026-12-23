@@ -77,3 +77,11 @@ def test_pd_difficulty_and_source_fidelity():
         assert q['referenceUrl']==row['参照根拠URL']
         assert q['verificationStatus']==row['検証状態']
         assert q['incorrectReasons']=={c:row['誤答'+c+'の理由'] for c in LABELS if c!=q['correctLabel']}
+
+
+def test_visible_exam_name_is_official():
+    name='高度情報技術データ・AI試験（DA）'
+    for path in ('index.html','a1/index.html','pd/data-ai/a2.html','pd/data-ai/b.html','assets/exam-config.js'):
+        text=(ROOT/path).read_text(encoding='utf-8')
+        assert name in text, path
+        assert 'プロフェッショナル' not in text and 'PROFESSIONAL' not in text, path

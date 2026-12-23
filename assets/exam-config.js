@@ -28,7 +28,7 @@ window.IPA_EXAM_CONFIG = Object.freeze({
   }),
   scB: Object.freeze({ enabled: true, moduleKind: "case-mock", dataDirectory: "data/sc-b/", storageKey: "ipa-sc-b-progress-v1" }),
   pdAiA2: Object.freeze({
-    title: "プロフェッショナル（データ・AI） 科目A-2", enabled: true,
+    title: "高度情報技術データ・AI試験（DA） 科目A-2", enabled: true,
     moduleKind: "original-mock", questionUrl: "../../data/pd-ai-a2/questions.json",
     expectedQuestionCount: 230, maxQuestionNumber: 23,
     sourceExamLabel: "オリジナル予想問題", storageKey: "ipa-pd-ai-a2-progress-v2",
